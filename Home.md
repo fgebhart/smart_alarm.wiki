@@ -1,0 +1,33 @@
+# Welcome to the Smart Alarm wiki!
+
+This wiki provides an instruction of how to set up the smart alarm project. It includes soldering, 3d printing and setting up the software.
+
+
+See the following table of content for all information:
+
+# [Installation Guide](Installation-Guide):
+
+1. Raspberry Pi Zero running Raspbian
+2. WiFi Dongle
+3. Display
+4. Enable Audio
+5. Audio Amplifier and Speaker
+6. Button
+7. Photocell
+8. Clone Project Code
+9. Configure something
+10. 3D-Printed Case
+
+
+## 0. Hardware Needed
+
+In order to complete the project you need the following (or similar) things:
+
+* Raspberry Pi Zero (with minor changes you might as well use a different Raspberry Pi)
+* Micro SD Card
+* USB-WiFi Dongle
+* Audio Amplifier PAM8403
+* 3 Watt 4 Ohm Speaker (40mm diameter)
+* 14-Segment Alphanumeric Display
+* Resistors, Capacitors, Wires, ...
+
