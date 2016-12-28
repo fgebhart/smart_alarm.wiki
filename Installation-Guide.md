@@ -3,10 +3,61 @@ The following steps will provide a precise instruction of how to complete the sm
 
 ## 1. Raspberry Pi Zero running Raspbian
 
-In order to complete this project you need to set up a Raspberry Pi running Raspbian, the Debian version of Raspberry Pi. Sure you might use different Raspberry Pis and a different OS, but therefore you might need to modify your system somewhat. For example if you want to use Raspberry Pi 3 you don't have to buy and use an additional wifi-dongle, might just use the on-board audio output, but might not be able to use the given 3D-printable case. So by changing some parts of this project you got to keep in mind that this instruction is based on using Raspberry Pi Zero
+In order to complete this project you need to set up a Raspberry Pi running Raspbian, the Debian version of Raspberry Pi. Sure you might use different Raspberry Pis and a different OS, but therefore you might need to modify your system somewhat. For example if you want to use Raspberry Pi 3 you don't have to buy and use an additional WiFi-stick, might just use the on-board audio output, but might not be able to use the given 3D-printable case. So by changing some parts of this project you got to keep in mind that this instruction is based on using Raspberry Pi Zero.
 
+### 1.1 Installing Raspbian
 
-## 2. WiFi Dongle
+Visit the [Raspberry Pi webpage](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) and follow the instructions of how to download and write the Raspbian image to your sd-card. Once your sd-card is set up, plug it into your Pi and connect mouse, keyboard and screen to the Pi.
+ 
+
+## 2. WiFi Stick
+
+In order to fit the Raspberry Pi Zero in the 3D-printable case and save a lot of space, we have to take apart the USB-WiFi-Stick and solder it to the Pis underneath test pads. But first make sure to configure your WiFi connection before soldering it to the board. Therefore you might use a USB hub to provide multiple USB connections.
+
+### 2.1 Configure WiFi 
+
+Plug in your WiFi stick and establish a connection to your local network. Once this is done type
+
+`ifconfig`
+
+on your Pis command line to figure out your ip-address. Now try to connect to your Raspberry Pi using your computer and ssh, like this:
+
+`ssh pi@ip-address`
+
+Replace 'ip-address' in this command by the Pis ip-address. Once this connection is established reboot your Pi in order to see if it connects to the configured network automatically. Now shutdown your Pi, unplug all devices and prepare your solder iron.
+
+_***CAUTION:*** After soldering a device to the Raspberry Pi Zeros test pads, you will not be able to plugin other USB devices via the micro USB connection anymore. This includes devices like mouse and keyboard, therefore it is important to be capable of using the ssh connection for all further steps in this instruction. If you prefer playing around with multiple USB devices first, you might just postpone this step to the end of this instruction._
+
+### 2.2 Take Apart WiFi Stick
+
+Like shown on [home of this wiki](https://github.com/fgebhart/smart_alarm/wiki) this project uses the "EDIMAX EW-7811UN Wireless USB Adapter". Of course it should be possible to use just any kind of WiFi USB Stick in this project, but keep in mind that we just tested the one described. 
+
+Now take apart the WiFi-stick by ..................................... like shown in the picture:
+
+_***PICTURE: TAKE APART WIFI STICK***_
+
+### 2.3 Soldering to Pis Test Pads
+
+After taking apart the WiFi-stick you'll need to cut four wires to a length of about 4cm. Solder the USB connections to the Raspberry Pi Zero test pads like shown in the picture:
+
+_***PICTURE: CONNECT USB TO PIS TEST PADS***_
+
+Again, keep in mind, that it will not be possible to connect additional USB devices to the Pis micro USB connection after using the USB test pads. Once the soldering is done, plug in the Pis power supply and check if the connection is working. The WiFi-stick should start blinking a few seconds after plugging in the power supply. Wait until booting is done and establish a WiFi ssh connection. All further steps will be based on using a ssh connection like this. In order to check your internet connection and update your Pi to the latest Raspbian version, type:
+
+`sudo apt-get update` and `sudo apt-get upgrade`.
+
+### Optional: 2.4 Configuring Multiple WiFi Connections
+
+If you plan to use your device in multiple networks you'll need to configure them first. By just using one WiFi connection you might just skip this step. Adding additional network connections you need to modify the file `/etc/wpa_supplicant/wpa_supplicant.conf`. Therefore type:
+
+`sudo nano /etc/wpa_supplicant/wpa_supplicant.conf`
+
+and add additional network connections like this:
+
+_***PICTURE: MULTIPLE WIFI CONNECTIONS***_
+
+for more information check [this tutorial](http://www.algissalys.com/how-to/how-to-raspberry-pi-multiple-wifi-setup-through-the-command-line).
+
 
 ## 3. Display
 
