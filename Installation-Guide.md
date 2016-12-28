@@ -54,7 +54,7 @@ If you plan to use your device in multiple networks you'll need to configure the
 
 and add additional network connections like this:
 
-_***PICTURE: MULTIPLE WIFI CONNECTIONS***_
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/multiple_networks.jpg" width="600">
 
 for more information check [this tutorial](http://www.algissalys.com/how-to/how-to-raspberry-pi-multiple-wifi-setup-through-the-command-line).
 
