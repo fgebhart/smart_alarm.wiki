@@ -8,7 +8,7 @@ See the following table of content for all information:
 # [Installation Guide](Installation-Guide):
 
 1. Raspberry Pi Zero running Raspbian
-2. WiFi Dongle
+2. WiFi-Stick
 3. Display
 4. Enable Audio
 5. Audio Amplifier and Speaker
@@ -24,8 +24,9 @@ See the following table of content for all information:
 In order to complete the project you need the following (or similar) things:
 
 * Raspberry Pi Zero (with minor changes you might as well use a different Raspberry Pi)
+* Keyboard, Mouse and Screen (for initial setup)
 * Micro SD Card (8GB or more is recommended)
-* USB-WiFi Dongle (for example: EDIMAX EW-7811UN Wireless USB Adapter)
+* USB-WiFi-Stick (for example: EDIMAX EW-7811UN Wireless USB Adapter)
 * Audio Amplifier PAM8403
 * 3 Watt 4 Ohm Speaker (40mm diameter)
 * 14-Segment Alphanumeric Display
