@@ -24,8 +24,8 @@ See the following table of content for all information:
 In order to complete the project you need the following (or similar) things:
 
 * Raspberry Pi Zero (with minor changes you might as well use a different Raspberry Pi)
-* Micro SD Card
-* USB-WiFi Dongle
+* Micro SD Card (8GB or more is recommended)
+* USB-WiFi Dongle (for example: EDIMAX EW-7811UN Wireless USB Adapter)
 * Audio Amplifier PAM8403
 * 3 Watt 4 Ohm Speaker (40mm diameter)
 * 14-Segment Alphanumeric Display
