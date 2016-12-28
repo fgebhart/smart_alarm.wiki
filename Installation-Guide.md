@@ -10,7 +10,7 @@ In order to complete this project you need to set up a Raspberry Pi running Rasp
 Visit the [Raspberry Pi webpage](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) and follow the instructions of how to download and write the Raspbian image to your sd-card. Once your sd-card is set up, plug it into your Pi and connect mouse, keyboard and screen to the Pi.
  
 
-## 2. WiFi Stick
+## 2. WiFi-Stick
 
 In order to fit the Raspberry Pi Zero in the 3D-printable case and save a lot of space, we have to take apart the USB-WiFi-Stick and solder it to the Pis underneath test pads. But first make sure to configure your WiFi connection before soldering it to the board. Therefore you might use a USB hub to provide multiple USB connections.
 
@@ -60,6 +60,8 @@ for more information check [this tutorial](http://www.algissalys.com/how-to/how-
 
 
 ## 3. Display
+
+This step contains the soldering and configuration of the "Alphanumeric Display". Again you might choose a different display. Doing so you have to apply small changes when it comes to coding as well as using the 3d-printable case. The display we are using for this project goes by the name "Adafruit 0.54" Quad Alphanumeric FeatherWing Display" and is [provided by adafruit](https://www.adafruit.com/products/3127). This model comes together with the 14-Segment Alphanumeric LED FeatherWing containing the HT16K33 driver chip, which handles the multiplexing of the commands. Therefore we are able to control the display using the Raspberry Pi and I2C protocol. And of course [adafruit also provide a ready-to-use library](https://github.com/adafruit/Adafruit_LED_Backpack), which enables us of simply sending all kinds of strings to the display.
 
 ## 4. Enable Audio
 
