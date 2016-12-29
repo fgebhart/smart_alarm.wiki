@@ -32,7 +32,9 @@ If you already have printed the case you might take the chance to see if it fits
 
 <img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/grib_board_in_case.JPG" width="600">
 
-Once you are done preparing the hole grid board, soldering the display to the Pi is up next. Grab your colored wires and cut them to a length of about 10cm. Put the display centered into the top row of holes. Check the 
+Once you are done preparing the hole grid board, soldering the display to the Pi is up next. Grab your colored wires and cut them to a length of about 10cm. Put the display centered into the top row of holes. Check the [adafruit tutorials pinout page](https://learn.adafruit.com/14-segment-alpha-numeric-led-featherwing/pinouts) for details about the wiring. You need to connect four wires: 3.3V; GND and the two I2C pins: SDA and SCL. Consider the following schematic diagram concerning the wiring of the display and the Raspberry Pi:
+
+----Image Pi Display Fritzing------
 
 Once you are done with the tutorial
 
