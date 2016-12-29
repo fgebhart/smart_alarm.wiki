@@ -12,7 +12,42 @@ First visit the [Raspberry Pi downloads page](https://www.raspberrypi.org/downlo
 
 # 2. Display
 
-This step contains the soldering and configuration of the "Alphanumeric Display". Again you might choose a different display. Doing so you have to apply small changes when it comes to coding as well as using the 3d-printable case. The display we are using for this project goes by the name "Adafruit 0.54" Quad Alphanumeric FeatherWing Display" and is [provided by adafruit](https://www.adafruit.com/products/3127). This model comes together with the 14-Segment Alphanumeric LED FeatherWing containing the HT16K33 driver chip, which handles the multiplexing of the commands. Therefore we are able to control the display using the Raspberry Pi and I2C protocol. And of course [adafruit also provide a ready-to-use library](https://github.com/adafruit/Adafruit_LED_Backpack), which enables us of simply sending all kinds of strings to the display.
+This step contains the soldering and configuration of the "Alphanumeric Display". Again you might choose a different display. Doing so you have to apply small changes when it comes to coding as well as using the 3d-printable case. The display, we are using for this project, goes by the name "Adafruit 0.54" Quad Alphanumeric FeatherWing Display" and is [provided by adafruit](https://www.adafruit.com/products/3127). This model comes together with the 14-Segment Alphanumeric LED FeatherWing containing the HT16K33 driver chip, which handles the multiplexing of the commands. Therefore we are able to control the display using the Raspberry Pi and I2C protocol. And of course [adafruit also provide a ready-to-use library](https://github.com/adafruit/Adafruit_LED_Backpack), which enables us of simply sending all kinds of strings to the display. But first lets care about the soldering.
+
+## 2.1 Display Assembly
+
+Follow [this nice instructions given by adafruit](https://learn.adafruit.com/14-segment-alpha-numeric-led-featherwing/) for information about the assembly of the display and the FeatherWing.
+
+## 2.2 Install Display Library
+
+Once you are done assembling you need to install the [Adafruit_LED_Backpack library](https://github.com/adafruit/Adafruit_LED_Backpack). First prepare your system by typing:
+
+`sudo apt-get update`
+`sudo apt-get install build-essential python-dev`
+
+also you'll need to install the python-smbus and python-imaging libraries:
+
+`sudo apt-get install python-smbus python-imaging`
+
+In your Raspberry Pis home folder type:
+
+`https://github.com/adafruit/Adafruit_Python_LED_Backpack.git`
+
+in order to clone the Adafruit github repository to your Pi. Unzip the file, navigate inside the library's directory and execute the setup.py file:
+
+`sudo python setup.py install`
+
+## 2.3 Testing the Display
+
+Once your installation is finished and your assembly is correct you might switch to the folder
+
+`cd /Adafruit_Python_LED_Backpack/examples/`
+
+and run the following test script:
+
+`python alphanum4_test.py`
+
+If you have done everything right, you should be able to see a text message running through the display. Having trouble lighting up all segments you might want to check all your soldering joints again.
 
 # 4. Enable Audio
 
