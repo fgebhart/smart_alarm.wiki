@@ -79,17 +79,20 @@ and run the following test script:
 
 If you have done everything right, you should be able to see a text message running through the display. Having trouble lighting up all segments you might want to check all your soldering joints again.
 
-# 4. Enable Audio
 
-# 5. Audio Amplifier and Speaker
+# 3. Enable Audio
 
-# 6. Button
+You might have noticed the Raspberry Pi Zeros lack of an audio output. Building an alarm clock without any chance of playing sounds might cause a bunch of oversleeps and angry bosses. But don't worry some skillful people already found a hack to cover the lacking audio output at the Pi Zero. All you need to do is following the [adafruit tutorial of how to Add a Basic Audio Output to Raspberry Pi Zero](https://learn.adafruit.com/adding-basic-audio-ouput-to-raspberry-pi-zero/overview). 
 
-# 7. Photocell
+# 4. Audio Amplifier and Speaker
 
-# 8. Clone Project Code
+# 5. Button
 
-# 9. Configure something
+# 6. Photocell
+
+# 7. Clone Project Code
+
+# 8. Configure something
 
 # X. WiFi-Stick
 
