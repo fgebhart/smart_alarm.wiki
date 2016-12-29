@@ -34,9 +34,14 @@ If you already have printed the case you might take the chance to see if it fits
 
 Once you are done preparing the hole grid board, soldering the display to the Pi is up next. Grab your colored wires and cut them to a length of about 10cm. Put the display centered into the top row of holes. Check the [adafruit tutorials pinout page](https://learn.adafruit.com/14-segment-alpha-numeric-led-featherwing/pinouts) for details about the wiring. You need to connect four wires: 3.3V; GND and the two I2C pins: SDA and SCL. Consider the following schematic diagram concerning the wiring of the display and the Raspberry Pi:
 
-----Image Pi Display Fritzing------
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/fritzing_display_zero.jpg" width="600">
 
-Once you are done with the tutorial
+Having the display and the raspberry pi successfully soldered and mounted on the hole grid board, your setup should look something like this:
+
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/display_zero_board.JPG" width="600">
+
+Now continue installing the corresponding Adafruit library.
+
 
 ## 2.2 Install Display Library
 
@@ -57,9 +62,14 @@ in order to clone the Adafruit github repository to your Pi. Unzip the file, nav
 
 `sudo python setup.py install`
 
+
 ## 2.3 Testing the Display
 
-Once your installation is finished and your assembly is correct you might switch to the folder
+Once your installation is finished and your assembly is correct you might go ahead and check if the display is working. First enable the _I2C_ protocol by typing:
+
+`sudo raspi-config`
+
+navigate to the `Advanced Options` menu and enable the _I2C_ protocol. `sudo reboot` your Pi to apply the changes. Now switch to the folder
 
 `cd /Adafruit_Python_LED_Backpack/examples/`
 
@@ -95,7 +105,7 @@ on your Pis command line to figure out your ip-address. It turns out _ssh_ is no
 
 `sudo raspi-config`
 
-navigate to the `Advanced Options` menu and enable the _ssh_ connection. `sudo reboot` your Pi in order to confirm the changes. Now try to connect to your Raspberry Pi using your computer and ssh, like this:
+navigate to the `Advanced Options` menu and enable the _ssh_ connection. `sudo reboot` your Pi in order to apply the changes. Now try to connect to your Raspberry Pi using your computer and ssh, like this:
 
 `ssh pi@ip-address`
 
