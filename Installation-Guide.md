@@ -1,20 +1,36 @@
-The following steps will provide a precise instruction of how to complete the smart alarm project:
+The following steps will provide a precise instruction of how to complete the smart alarm project. Depending on what you prefer first you might choose a different order. We recommend sticking to the given order, though. So you will not mix things up.
 
 
-## 1. Raspberry Pi Zero running Raspbian
+# 1. Raspberry Pi Zero running Raspbian
 
 In order to complete this project you need to set up a Raspberry Pi running Raspbian (Lite), the Debian version of Raspberry Pi. Sure you might use different Raspberry Pis and a different OS, but therefore you might need to modify your system somewhat. For example if you want to use Raspberry Pi 3 you don't have to buy and use an additional WiFi-stick, might just use the on-board audio output, but might not be able to use the given 3D-printable case. So by changing some parts of this project you got to keep in mind that this instruction is based on using Raspberry Pi Zero.
 
-### 1.1 Installing Raspbian
+## 1.1 Installing Raspbian
 
 First visit the [Raspberry Pi downloads page](https://www.raspberrypi.org/downloads/raspbian/) and download the latest Raspbian Lite image. We decided to work with the Lite version, since this project has no need for a graphical user interface. Now follow the [instructions page](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) of how to download and write the Raspbian image to your sd-card. Once your sd-card is set up, plug it into your Pi and connect mouse, keyboard and screen to the Pi.
- 
 
-## 2. WiFi-Stick
+
+# 2. Display
+
+This step contains the soldering and configuration of the "Alphanumeric Display". Again you might choose a different display. Doing so you have to apply small changes when it comes to coding as well as using the 3d-printable case. The display we are using for this project goes by the name "Adafruit 0.54" Quad Alphanumeric FeatherWing Display" and is [provided by adafruit](https://www.adafruit.com/products/3127). This model comes together with the 14-Segment Alphanumeric LED FeatherWing containing the HT16K33 driver chip, which handles the multiplexing of the commands. Therefore we are able to control the display using the Raspberry Pi and I2C protocol. And of course [adafruit also provide a ready-to-use library](https://github.com/adafruit/Adafruit_LED_Backpack), which enables us of simply sending all kinds of strings to the display.
+
+# 4. Enable Audio
+
+# 5. Audio Amplifier and Speaker
+
+# 6. Button
+
+# 7. Photocell
+
+# 8. Clone Project Code
+
+# 9. Configure something
+
+# X. WiFi-Stick
 
 In order to fit the Raspberry Pi Zero in the 3D-printable case and save a lot of space, we have to take apart the USB-WiFi-Stick and solder it to the Pis underneath test pads. But first make sure to configure your WiFi connection before soldering it to the board. Therefore you might use a USB hub to provide multiple USB connections.
 
-### 2.1 Configure WiFi 
+## X.1 Configure WiFi 
 
 Plug in your WiFi stick and establish a connection to your local network. Once this is done type
 
@@ -32,7 +48,7 @@ Replace 'ip-address' in this command by the Pis ip-address. Once this connection
 
 _***CAUTION:*** After soldering a device to the Raspberry Pi Zeros test pads, you will not be able to plugin other USB devices via the micro USB connection anymore. This includes devices like mouse and keyboard, therefore it is important to be capable of using the ssh connection for all further steps in this instruction. If you prefer playing around with multiple USB devices first, you might just postpone this step to the end of this instruction._
 
-### 2.2 Take Apart WiFi Stick
+## X.2 Take Apart WiFi Stick
 
 Like shown on [home of this wiki](https://github.com/fgebhart/smart_alarm/wiki) this project uses the "EDIMAX EW-7811UN Wireless USB Adapter". Of course it should be possible to use just any kind of WiFi USB Stick in this project, but keep in mind that we just tested the one described. 
 
@@ -40,7 +56,7 @@ Now take apart the WiFi-stick by ..................................... like show
 
 _***PICTURE: TAKE APART WIFI STICK***_
 
-### 2.3 Soldering to Pis Test Pads
+## X.3 Soldering to Pis Test Pads
 
 After taking apart the WiFi-stick you'll need to cut four wires to a length of about 4cm. Solder the USB connections to the Raspberry Pi Zero test pads like shown in the picture:
 
@@ -50,7 +66,7 @@ Again, keep in mind, that it will not be possible to connect additional USB devi
 
 `sudo apt-get update` and `sudo apt-get upgrade`.
 
-### Optional: 2.4 Configuring Multiple WiFi Connections
+## Optional: X.4 Configuring Multiple WiFi Connections
 
 If you plan to use your device in multiple networks you'll need to configure them first. By just using one WiFi connection you might just skip this step. Adding additional network connections you need to modify the file `/etc/wpa_supplicant/wpa_supplicant.conf`. Therefore type:
 
@@ -63,20 +79,4 @@ and add additional network connections like this:
 for more information check [this tutorial](http://www.algissalys.com/how-to/how-to-raspberry-pi-multiple-wifi-setup-through-the-command-line).
 
 
-## 3. Display
-
-This step contains the soldering and configuration of the "Alphanumeric Display". Again you might choose a different display. Doing so you have to apply small changes when it comes to coding as well as using the 3d-printable case. The display we are using for this project goes by the name "Adafruit 0.54" Quad Alphanumeric FeatherWing Display" and is [provided by adafruit](https://www.adafruit.com/products/3127). This model comes together with the 14-Segment Alphanumeric LED FeatherWing containing the HT16K33 driver chip, which handles the multiplexing of the commands. Therefore we are able to control the display using the Raspberry Pi and I2C protocol. And of course [adafruit also provide a ready-to-use library](https://github.com/adafruit/Adafruit_LED_Backpack), which enables us of simply sending all kinds of strings to the display.
-
-## 4. Enable Audio
-
-## 5. Audio Amplifier and Speaker
-
-## 6. Button
-
-## 7. Photocell
-
-## 8. Clone Project Code
-
-## 9. Configure something
-
-## 10. 3D-Printed Case
+# 10. 3D-Printed Case
