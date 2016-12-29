@@ -16,7 +16,25 @@ This step contains the soldering and configuration of the "Alphanumeric Display"
 
 ## 2.1 Display Assembly
 
-Follow [this nice instructions given by adafruit](https://learn.adafruit.com/14-segment-alpha-numeric-led-featherwing/) for information about the assembly of the display and the FeatherWing.
+Follow [this nice instructions given by adafruit](https://learn.adafruit.com/14-segment-alpha-numeric-led-featherwing/) for information about the assembly of the display and the FeatherWing. First you need to solder some pins to the FeatherWing:
+
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/feather_pins_solder.JPG" width="600">
+
+Next you need to plug the display into the FeatherWing board and solder all the pins to the board. Again check the [adafruit tutorial](https://learn.adafruit.com/14-segment-alpha-numeric-led-featherwing/) for details and orientation of the displays assembly.
+
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/display_pins_solder.JPG" width="600">
+
+In order to check the display you need to connect it to the Raspberry Pi. Therefore you might want to grab some wires, preferably multiple colors. But before connecting everything together, we recommend to first take the hole grid board and cut out a whole in the lower center. The hole grid board which we are using is 70mm times 50mm and fits perfectly into the provided case. Use the cordless mill to cut a whole into the board, like shown in this picture:
+
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/drill_board_hole.JPG" width="600">
+
+If you already have printed the case you might take the chance to see if it fits. Put the speaker on the provided cut-out and the hole grid board on top of it. Since those boards are not the highest quality, the position of the four wholes at the edges of the board may vary a bit. Don't worry if two of the holes are not fitting exactly to the corresponding screw holes, everything will be squeezed together in the end, such that the use of two screws will be perfectly fine.
+
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/grib_board_in_case.JPG" width="600">
+
+Once you are done preparing the hole grid board, soldering the display to the Pi is up next. Grab your colored wires and cut them to a length of about 10cm. Put the display centered into the top row of holes. Check the 
+
+Once you are done with the tutorial
 
 ## 2.2 Install Display Library
 
