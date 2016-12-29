@@ -3,11 +3,11 @@ The following steps will provide a precise instruction of how to complete the sm
 
 ## 1. Raspberry Pi Zero running Raspbian
 
-In order to complete this project you need to set up a Raspberry Pi running Raspbian, the Debian version of Raspberry Pi. Sure you might use different Raspberry Pis and a different OS, but therefore you might need to modify your system somewhat. For example if you want to use Raspberry Pi 3 you don't have to buy and use an additional WiFi-stick, might just use the on-board audio output, but might not be able to use the given 3D-printable case. So by changing some parts of this project you got to keep in mind that this instruction is based on using Raspberry Pi Zero.
+In order to complete this project you need to set up a Raspberry Pi running Raspbian (Lite), the Debian version of Raspberry Pi. Sure you might use different Raspberry Pis and a different OS, but therefore you might need to modify your system somewhat. For example if you want to use Raspberry Pi 3 you don't have to buy and use an additional WiFi-stick, might just use the on-board audio output, but might not be able to use the given 3D-printable case. So by changing some parts of this project you got to keep in mind that this instruction is based on using Raspberry Pi Zero.
 
 ### 1.1 Installing Raspbian
 
-Visit the [Raspberry Pi webpage](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) and follow the instructions of how to download and write the Raspbian image to your sd-card. Once your sd-card is set up, plug it into your Pi and connect mouse, keyboard and screen to the Pi.
+First visit the [Raspberry Pi downloads page](https://www.raspberrypi.org/downloads/raspbian/) and download the latest Raspbian Lite image. We decided to work with the Lite version, since this project has no need for a graphical user interface. Now follow the [instructions page](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) of how to download and write the Raspbian image to your sd-card. Once your sd-card is set up, plug it into your Pi and connect mouse, keyboard and screen to the Pi.
  
 
 ## 2. WiFi-Stick
@@ -20,7 +20,11 @@ Plug in your WiFi stick and establish a connection to your local network. Once t
 
 `ifconfig`
 
-on your Pis command line to figure out your ip-address. Now try to connect to your Raspberry Pi using your computer and ssh, like this:
+on your Pis command line to figure out your ip-address. It turns out _ssh_ is no more activated by default since December 2016. To activate _ssh_ type
+
+`sudo raspi-config`
+
+navigate to the `Advanced Options` menu and enable the _ssh_ connection. `sudo reboot` your Pi in order to confirm the changes. Now try to connect to your Raspberry Pi using your computer and ssh, like this:
 
 `ssh pi@ip-address`
 
