@@ -12,7 +12,7 @@ First visit the [Raspberry Pi downloads page](https://www.raspberrypi.org/downlo
 
 # 2. Display
 
-This step contains the soldering and configuration of the "Alphanumeric Display". Again you might choose a different display. Doing so you have to apply small changes when it comes to coding as well as using the 3d-printable case. The display, we are using for this project, goes by the name "Adafruit 0.54" Quad Alphanumeric FeatherWing Display" and is [provided by adafruit](https://www.adafruit.com/products/3127). This model comes together with the 14-Segment Alphanumeric LED FeatherWing containing the HT16K33 driver chip, which handles the multiplexing of the commands. Therefore we are able to control the display using the Raspberry Pi and I2C protocol. And of course [adafruit also provide a ready-to-use library](https://github.com/adafruit/Adafruit_LED_Backpack), which enables us of simply sending all kinds of strings to the display. But first lets care about the soldering.
+This step contains the soldering and configuration of the "Alphanumeric Display". Again you might choose a different display. Doing so you have to apply small changes when it comes to coding as well as using the 3d-printable case. The display, we are using for this project, goes by the name "Adafruit 0.54" Quad Alphanumeric FeatherWing Display" and is [provided by adafruit](https://www.adafruit.com/products/3127). This model comes together with the 14-Segment Alphanumeric LED FeatherWing containing the HT16K33 driver chip, which handles the multiplexing of the commands. Therefore we are able to control the display using the Raspberry Pi and I²C protocol. And of course [adafruit also provide a ready-to-use library](https://github.com/adafruit/Adafruit_LED_Backpack), which enables us of simply sending all kinds of strings to the display. But first lets care about the soldering.
 
 ## 2.1 Display Assembly
 
@@ -32,7 +32,7 @@ If you already have printed the case you might take the chance to see if it fits
 
 <img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/grib_board_in_case.JPG" width="600">
 
-Once you are done preparing the hole grid board, soldering the display to the Pi is up next. Grab your colored wires and cut them to a length of about 10cm. Put the display centered into the top row of holes. Check the [adafruit tutorials pinout page](https://learn.adafruit.com/14-segment-alpha-numeric-led-featherwing/pinouts) for details about the wiring. You need to connect four wires: 3.3V; GND and the two I2C pins: SDA and SCL. Consider the following schematic diagram concerning the wiring of the display and the Raspberry Pi:
+Once you are done preparing the hole grid board, soldering the display to the Pi is up next. Grab your colored wires and cut them to a length of about 10cm. Put the display centered into the top row of holes. Check the [adafruit tutorials pinout page](https://learn.adafruit.com/14-segment-alpha-numeric-led-featherwing/pinouts) for details about the wiring. You need to connect four wires: 3.3V; GND and the two I²C pins: SDA and SCL. Consider the following schematic diagram concerning the wiring of the display and the Raspberry Pi:
 
 <img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/fritzing_display_zero.jpg" width="600">
 
@@ -65,11 +65,11 @@ in order to clone the Adafruit github repository to your Pi. Unzip the file, nav
 
 ## 2.3 Testing the Display
 
-Once your installation is finished and your assembly is correct you might go ahead and check if the display is working. First enable the _I2C_ protocol by typing:
+Once your installation is finished and your assembly is faultlessly you might go ahead and check if the display is working. First enable the I²C protocol by typing:
 
 `sudo raspi-config`
 
-navigate to the `Advanced Options` menu and enable the _I2C_ protocol. `sudo reboot` your Pi to apply the changes. Now switch to the folder
+navigate to the `Advanced Options` menu and enable the I²C protocol. `sudo reboot` your Pi to apply the changes. Now switch to the folder
 
 `cd /Adafruit_Python_LED_Backpack/examples/`
 
@@ -101,11 +101,11 @@ Plug in your WiFi stick and establish a connection to your local network. Once t
 
 `ifconfig`
 
-on your Pis command line to figure out your ip-address. It turns out _ssh_ is no more activated by default since December 2016. To activate _ssh_ type
+on your Pis command line to figure out your ip-address. It turns out ssh is no more activated by default since December 2016. To activate ssh type
 
 `sudo raspi-config`
 
-navigate to the `Advanced Options` menu and enable the _ssh_ connection. `sudo reboot` your Pi in order to apply the changes. Now try to connect to your Raspberry Pi using your computer and ssh, like this:
+navigate to the `Advanced Options` menu and enable the ssh connection. `sudo reboot` your Pi in order to apply the changes. Now try to connect to your Raspberry Pi using your computer and ssh, like this:
 
 `ssh pi@ip-address`
 
