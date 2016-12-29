@@ -28,6 +28,7 @@ In order to complete the project you need the following (or similar) things:
 * Micro SD Card (8GB or more is recommended)
 * USB-WiFi-Stick (for example: EDIMAX EW-7811UN Wireless USB Adapter)
 * Audio Amplifier PAM8403
+* Hole Grid Board (70mm x 50mm x 1.2mm, 24x18 holes, plus one hole in each corner, can be found easily online)
 * 3 Watt 4 Ohm Speaker (40mm diameter)
 * 14-Segment Alphanumeric Display
 * Resistors, Capacitors, Wires, ...
