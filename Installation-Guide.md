@@ -7,7 +7,19 @@ In order to complete this project you need to set up a Raspberry Pi running Rasp
 
 ## 1.1 Installing Raspbian
 
-First visit the [Raspberry Pi downloads page](https://www.raspberrypi.org/downloads/raspbian/) and download the latest Raspbian Lite image. We decided to work with the Lite version, since this project has no need for a graphical user interface. Now follow the [instructions page](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) of how to download and write the Raspbian image to your sd-card. Once your sd-card is set up, plug it into your Pi and connect mouse, keyboard and screen to the Pi.
+First visit the [Raspberry Pi downloads page](https://www.raspberrypi.org/downloads/raspbian/) and download the latest Raspbian Lite image. We decided to work with the Lite version, since this project has no need for a graphical user interface. Now follow the [instructions page](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) of how to download and write the Raspbian image to your sd-card. Once your sd-card is set up, plug it into your Pi and connect mouse, keyboard and screen to the Pi. If you want to control your Pi via remote, navigate to the config menu of the Pi and enable ssh:
+
+`sudo raspi-config`
+
+select the ´Advanced Options` menu and press enter. Now select the option `SSH` and press enable. After `sudo reboot`ing your Pi the changes are applied. By typing:
+
+`ifconfig`
+
+the Raspberry Pi will tell you its ip-address. From your computer now, being in the same network, you are able to connect to the Pi via ssh like:
+
+`ssh pi@ip-address`
+
+enter the password and login to your Pi.
 
 
 # 2. Display
@@ -98,11 +110,7 @@ and run the following python script in order to display the time on your alphanu
 
 `python display_time.py`
 
-If you should encounter problems using the [adafruit Python LED Backpack library](https://github.com/adafruit/Adafruit_Python_LED_Backpack) try to recap the instructions in [section 2. Display](#2-display)
-
-where i want to end up: https://github.com/fgebhart/smart_alarm/wiki/Installation-Guide#2-display
-
-
+If you should encounter problems using the [adafruit Python LED Backpack library](https://github.com/adafruit/Adafruit_Python_LED_Backpack) try to recap the instructions in [section 2. Display](#2-display) and follow the steps in the mentioned [adafruit 14-Segment Alpha-numeric LED FeatherWing tutorial](https://learn.adafruit.com/14-segment-alpha-numeric-led-featherwing/overview) to check if you did not forget anything.
 
 
 # 4. Enable Audio
