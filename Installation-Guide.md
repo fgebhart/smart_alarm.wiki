@@ -15,7 +15,7 @@ If you want to control your Pi via remote, navigate to the config menu of the Pi
 
 `sudo raspi-config`
 
-select the ´Advanced Options` menu and press enter. Now select the option `SSH` and press enable. After `sudo reboot`ing your Pi the changes are applied. By typing:
+select the `Advanced Options` menu and press enter. Now select the option `SSH` and press enable. After `sudo reboot`ing your Pi the changes are applied. By typing:
 
 `ifconfig`
 
