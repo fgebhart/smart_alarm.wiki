@@ -19,7 +19,7 @@ See the following table of content for all information:
 10. 3D-Printed Case
 
 
-## 0. Hardware Needed
+## Hardware Needed
 
 In order to complete the project you need the following (or similar) things:
 
@@ -29,7 +29,7 @@ In order to complete the project you need the following (or similar) things:
 * **USB-WiFi-Stick** (for example: EDIMAX EW-7811UN Wireless USB Adapter)
 * **Audio Amplifier** (PAM8403)
 * **Hole Grid Board** (70mm x 50mm x 1.2mm, 24x18 holes, plus one hole in each corner, can be found easily online)
-* **Speaker **(3 Watt 4 Ohm 40mm diameter)
+* **Speaker** (3 Watt 4 Ohm 40mm diameter)
 * **14-Segment Alphanumeric Display**
 * Resistors, Capacitors, Wires, ...
 
