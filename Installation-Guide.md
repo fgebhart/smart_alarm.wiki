@@ -82,7 +82,20 @@ If you have done everything right, you should be able to see a text message runn
 
 # 3. Enable Audio
 
-You might have noticed the Raspberry Pi Zeros lack of an audio output. Building an alarm clock without any chance of playing sounds might cause a bunch of oversleeps and angry bosses. But don't worry some skillful people already found a hack to cover the lacking audio output at the Pi Zero. All you need to do is following the [adafruit tutorial of how to Add a Basic Audio Output to Raspberry Pi Zero](https://learn.adafruit.com/adding-basic-audio-ouput-to-raspberry-pi-zero/overview). 
+You might have noticed the Raspberry Pi Zeros lack of an audio output. Building an alarm clock without any chance of playing sounds might cause a bunch of oversleeps and angry bosses. But don't worry some skillful people already found a hack to cover the lacking audio output. All you need to do is following the [adafruit tutorial of how to Add a Basic Audio Output to Raspberry Pi Zero](https://learn.adafruit.com/adding-basic-audio-ouput-to-raspberry-pi-zero/overview). Using the alternate function of pins 13 and 18 enables the usage of _pulse-width-modulation_. Together with a small _low-pass-filter_ circuit we are able to generate a basic audio output. Consider the following schematic diagram for the wiring of the circuit.
+
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/fritzing_pwm_audio_zero.jpg" width="600">
+
+You'll need some resistors and capacitors to build the mentioned low-pass-filter. Of course you might just start soldering the circuit to your hole grid board, but we recommend to first us a breadboard to make sure you connect everything right and test the filter. Note that there are two low-pass-filter, each for one audio output, namely _right_ and _left_. There is only a need to have one audio output for this project, since there is just one speaker. On the next couple of pictures you will recognize two low-pass-filters, though. This is just because we had some earlier plans of adding two speakers. So don't worry about it and choose what you need for your project. If you are going to build the alarm clock with just one speaker, one filter (=one audio output) is enough.
+The resistors you need for the low-pass-filter are 150 Ohm and 270 Ohm. The capacitors need to have 10nF and 1µF. Try to find some space on your hole grid board where the resistors and capacitors don't contact the speaker, like shown in the next picture:
+
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/pwm_audio_front.JPG" width="600">
+
+Solder the wires following the fritzing connection diagram above. Once you are done, your circuit should look something like the next picture. The green wires at the bottom are the one coming from Raspberry Pi zero, the black wires at the top of the image are ground and coming from Pi as well. The green wires at the edge of the board are the audio output coming from the low-pass-filter and will be connected to the amplifier in the next step.
+
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/pwm_audio_back.JPG" width="600">
+
+Again note, that there is no need for both low-pass-filter, controlling just one speaker requires only one filter.
 
 # 4. Audio Amplifier and Speaker
 
