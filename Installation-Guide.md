@@ -305,7 +305,13 @@ which we will include in our `autostart` script later on. Looks like we are done
 
 # 6. Button
 
-How to stop sounds? - Sure by pushing buttons! Once you woke up you need to stop the alarm. Therefore we need to add a button to our project.
+How to stop sounds? - Sure by pushing buttons! Once you woke up you need to stop the alarm. Therefore we need to add a button to our project. All of you who have been working with buttons already might know about bouncing and debouncing. If you do not know about it, you might want to read [this excellent tutorial by Raspi.TV](http://raspi.tv/2013/how-to-use-interrupts-with-python-on-the-raspberry-pi-and-rpi-gpio). Even more information about how to debounce your buttons and how to readout your events in python can be found in [part 2](http://raspi.tv/2013/how-to-use-interrupts-with-python-on-the-raspberry-pi-and-rpi-gpio-part-2) and [part 3](http://raspi.tv/2013/how-to-use-interrupts-with-python-on-the-raspberry-pi-and-rpi-gpio-part-3) by Raspi.TV. If you don't want to read too much, skip the tutorials, grab your button and start wiring. Consider the following fritzing about the wiring:
+
+----image-----fritzing-----butto------
+
+
+
+
 
 
 # 7. Photocell
