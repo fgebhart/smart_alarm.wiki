@@ -126,7 +126,54 @@ If you should encounter problems using the [adafruit Python LED Backpack library
 
 ## 4.1 Low-Pass-Filter Circuit
 
-You might have noticed the Raspberry Pi Zeros lack of an audio output. Building an alarm clock without any chance of playing sounds might cause a bunch of oversleeps and angry bosses. But don't worry some skillful people already found a hack to cover the lacking audio output. All you need to do is following the [adafruit tutorial of how to Add a Basic Audio Output to Raspberry Pi Zero](https://learn.adafruit.com/adding-basic-audio-ouput-to-raspberry-pi-zero/overview). Using the alternate function of pins 13 and 18 enables the usage of _pulse-width-modulation_. Together with a small _low-pass-filter_ circuit we are able to generate a basic audio output. Consider the following schematic diagram for the wiring of the circuit.
+You might have noticed the Raspberry Pi Zeros lack of an audio output. Building an alarm clock without any chance of playing sounds might cause a bunch of oversleeps and angry bosses. But don't worry some skillful people already found a hack to cover the lacking audio output. All you need to do is following the [adafruit tutorial of how to Add a Basic Audio Output to Raspberry Pi Zero](https://learn.adafruit.com/adding-basic-audio-ouput-to-raspberry-pi-zero/overview). Stick to [Option 2. Manually Assigning PWM pins](https://learn.adafruit.com/adding-basic-audio-ouput-to-raspberry-pi-zero/pi-zero-pwm-audio#option-2-manually-assigning-pwm-pins) for and detailed instruction of how to configure your Raspberry Pi Zero. Here is a short summary of what you need to do. First update your Pi to the latest version:
+
+`sudo apt-get update`
+
+Then install the GPIO library:
+
+`sudo apt-get install raspi-gpio`
+
+Clone the [WiringPi repository](https://git.drogon.net/?p=wiringPi;a=summary) to your Pi and install it [like described in this tutorial](http://wiringpi.com/download-and-install/) by typing:
+
+`git clone git://git.drogon.net/wiringPi`
+
+Once it is successfully downloaded, change directory and build the files:
+
+`cd ~/wiringPi`
+`./build`
+
+Run:
+
+`gpio -v` and
+`gpio readall`
+
+to check if your installation was successful. Like displayed in the `readall` output you see the function of all pins of your Raspberry Pi Zero:
+
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/gpio_functions.jpg width="500">
+
+Change directory to:
+
+`cd ~/smart_alarm/tests/`
+
+Now compile and install the file `gpio_alt.c` by typing:
+
+`gcc -o gpio_alt gpio_alt.c`
+`sudo chown root:root gpio_alt`
+`sudo chmod u+s gpio_alt`
+`sudo mv gpio_alt /usr/local/bin/`
+
+Finally we are able to change the alternate functions of the Pis gpio pins. Like mentioned before we are looking to change the functions of pin 13 and 18 in order to enable PWM. Therefore you need to type:
+
+`gpio_alt -p 13 -f 0`
+`gpio_alt -p 18 -f 5`
+
+
+
+
+
+
+Using the alternate function of pins 13 and 18 enables the usage of _pulse-width-modulation_. Together with a small _low-pass-filter_ circuit we are able to generate a basic audio output. Consider the following schematic diagram for the wiring of the circuit.
 
 <img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/fritzing_pwm_audio_zero.jpg" width="500">
 
