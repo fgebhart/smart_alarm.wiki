@@ -90,7 +90,17 @@ Next type:
 
 `git clone https://github.com/fgebhart/smart_alarm.git`
 
-to clone the repository files to your Pi. This might take some minutes.
+to clone the repository files to your Pi. This might take some minutes. Once everything is downloaded to your Pi go to the folder `/home/pi/smart_alarm/tests/` by typing:
+
+`cd /home/pi/smart_alarm/tests/`
+
+and run the following python script in order to display the time on your alphanumeric display:
+
+`python display_time.py`
+
+If you should encounter problems using the [adafruit Python LED Backpack library](https://github.com/adafruit/Adafruit_Python_LED_Backpack) try to recap the instructions in [section 2. Display](#2.-display)
+
+
 
 
 # 4. Enable Audio
