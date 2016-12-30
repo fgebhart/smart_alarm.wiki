@@ -114,6 +114,11 @@ and run the following python script in order to display the time on your alphanu
 
 `python display_time.py`
 
+Also you might want to run
+
+`python scroll_text.py`
+
+and play around a little with the given python script.
 If you should encounter problems using the [adafruit Python LED Backpack library](https://github.com/adafruit/Adafruit_Python_LED_Backpack) try to recap the instructions in [section 2. Display](#2-display) and follow the steps in the mentioned [adafruit 14-Segment Alpha-numeric LED FeatherWing tutorial](https://learn.adafruit.com/14-segment-alpha-numeric-led-featherwing/overview) to check if you did not forget anything.
 
 
