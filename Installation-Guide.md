@@ -150,7 +150,7 @@ Run:
 
 to check if your installation was successful. Like displayed in the `readall` output you see the function of all pins of your Raspberry Pi Zero:
 
-<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/gpio_functions.jpg width="500">
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/gpio_functions.jpg" width="500">
 
 Change directory to:
 
@@ -168,10 +168,8 @@ Finally we are able to change the alternate functions of the Pis gpio pins. Like
 `gpio_alt -p 13 -f 0`
 `gpio_alt -p 18 -f 5`
 
-
-
-
-
+Keep in mind, that once you are rebooting your Pi, these functions will be reset to their default function. But don't worry we will cover this concern later by providing a script which is being executed every time on bootup.
+If you now run the command `gpio readall` again, you will notice the new and desired functions of the pins 13 and 18.
 
 Using the alternate function of pins 13 and 18 enables the usage of _pulse-width-modulation_. Together with a small _low-pass-filter_ circuit we are able to generate a basic audio output. Consider the following schematic diagram for the wiring of the circuit.
 
@@ -190,7 +188,14 @@ Again note, that there is no need for both low-pass-filter, controlling just one
 
 ## 4.2 Testing Sound
 
-Once your circuit is soldered and your alternate pin function is configured via device tree overlay, like described in [this tutorial](https://learn.adafruit.com/adding-basic-audio-ouput-to-raspberry-pi-zero/pi-zero-pwm-audio) you are ready to test, if your Raspberry Pi Zero is capable of playing sound.
+Once your circuit is soldered and your alternate pin function is configured via device tree overlay, like described in [this tutorial](https://learn.adafruit.com/adding-basic-audio-ouput-to-raspberry-pi-zero/pi-zero-pwm-audio) you are ready to test, if your Raspberry Pi Zero is capable of playing sound. Therefore it might be handy to install the omxplayer, by typing: (note: if you did install the Raspbian OS rather than the Lite version, omxplayer is already installed by default)
+
+`sudo apt-get install omxplayer`
+
+now change folder and run omxplayer to play the example audio file:
+
+`cd ~/smart_alarm//tests/`
+`omxplayer example.mp3`
 
 
 
