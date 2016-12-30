@@ -315,11 +315,11 @@ All of you who have been working with buttons already might know about bouncing 
 
 You might choose some space at the bottom of your hole grid board to solder the connections to. Make sure to not get too close to the speaker. You need two resistors: 1x 1k Ohm and 1x 10k Ohm, one capacitor with 100nF and some wires. Connect everything like shown in the image above. The 1k Ohm resistor is connected between the two red wires, the 10k Ohm resistor is connected between the yellow and black wires. Your soldering on the hole grid board should like the following picture. On the front:
 
-<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/button_debounce_back.JPG" width="500">
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/button_debounce_front.JPG" width="500">
 
 And on the back:
 
-<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/button_debounce_front.JPG" width="500">
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/button_debounce_back.JPG" width="500">
 
 If you got your case already printed you might want to check if the button fits into the provided slot like this:
 
