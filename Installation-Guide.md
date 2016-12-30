@@ -7,7 +7,11 @@ In order to complete this project you need to set up a Raspberry Pi running Rasp
 
 ## 1.1 Installing Raspbian
 
-First visit the [Raspberry Pi downloads page](https://www.raspberrypi.org/downloads/raspbian/) and download the latest Raspbian Lite image. We decided to work with the Lite version, since this project has no need for a graphical user interface. Now follow the [instructions page](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) of how to download and write the Raspbian image to your sd-card. Once your sd-card is set up, plug it into your Pi and connect mouse, keyboard and screen to the Pi. If you want to control your Pi via remote, navigate to the config menu of the Pi and enable ssh:
+First visit the [Raspberry Pi downloads page](https://www.raspberrypi.org/downloads/raspbian/) and download the latest Raspbian Lite image. We decided to work with the Lite version, since this project has no need for a graphical user interface. Now follow the [instructions page](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) of how to download and write the Raspbian image to your sd-card. Once your sd-card is set up, plug it into your Pi and connect mouse, keyboard and screen to the Pi.
+
+## 1.2 Enabling SSH (Optional)
+
+If you want to control your Pi via remote, navigate to the config menu of the Pi and enable ssh:
 
 `sudo raspi-config`
 
@@ -188,7 +192,7 @@ Again, keep in mind, that it will not be possible to connect additional USB devi
 
 `sudo apt-get update` and `sudo apt-get upgrade`.
 
-## Optional: X.4 Configuring Multiple WiFi Connections
+## X.4 Configuring Multiple WiFi Connections (Optional)
 
 If you plan to use your device in multiple networks you'll need to configure them first. By just using one WiFi connection you might just skip this step. Adding additional network connections you need to modify the file `/etc/wpa_supplicant/wpa_supplicant.conf`. Therefore type:
 
