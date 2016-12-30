@@ -106,7 +106,7 @@ The resistors you need for the low-pass-filter are 150 Ohm and 270 Ohm. The capa
 
 <img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/pwm_audio_front.JPG" width="500">
 
-Solder the wires following the fritzing connection diagram above. Once you are done, your circuit should look something like the next picture. The green wires at the bottom are the one coming from Raspberry Pi zero, the black wires at the top of the image are ground and coming from Pi as well. The green wires at the edge of the board are the audio output coming from the low-pass-filter and will be connected to the amplifier in the next step.
+Solder the wires following the fritzing connection diagram above. Once you are done, your circuit should look something like the next picture. The green wires at the bottom are the one coming from Raspberry Pi Zero pins 13 and 18, the black wires at the top of the image are ground and coming from Pi as well. The green wires at the edge of the board are the audio output coming from the low-pass-filter and will be connected to the amplifier in the next step.
 
 <img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/pwm_audio_back.JPG" width="500">
 
