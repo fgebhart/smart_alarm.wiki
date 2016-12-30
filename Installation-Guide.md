@@ -303,12 +303,12 @@ which sets the system volume to 100%. If you are having trouble playing sounds, 
 which we will include in our `autostart` script later on. Looks like we are done playing sounds. What to do with playing sounds? Stop them!
 
 
-# 5. Button
+# 6. Button
 
 How to stop sounds? - Sure by pushing buttons! Once you woke up you need to stop the alarm. Therefore we need to add a button to our project.
 
 
-# 6. Photocell
+# 7. Photocell
 
 
 
