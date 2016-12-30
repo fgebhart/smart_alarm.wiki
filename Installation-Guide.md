@@ -236,6 +236,37 @@ Again test your system by running:
 This script prompts you to enter a text and reads it by using pyttsx and espeak.
 
 
+## 4.5 Install Music Player Client & Daemon
+
+Because we don't just want to play mp3 files which we have locally on the Pis sd card, we need to install the [Music Player Client & Daemon](https://musicpd.org/). Using the mpc we are able to listen to tons of different internet radio stations. Since this alarm clock is a _Internet of Things_ alarm clock, we for sure want to enable listening to internet radio stations. So go ahead and install
+
+`sudo apt-get install mpd mpc`
+
+Now you can use your own client to play the internet radio station you like. Check the most important commands:
+
+* `mpc add radio_station_name` : Adds your station to the mpc playlist
+* `mpc playlist` : Displays the content of the mpc playlist
+* `mpc clear` : Clears the current playlist
+* `mpc play` : plays your playlist, with one radio station at random
+* `mpc stop` : stops the play of some station
+
+In the end we are using those commands via our python scripts together with the python library `os` like this:
+
+`os.system('mpc play')`
+
+But before we are able to run your playlist of radio stations, we first need to add at least one station. Of course there are millions of stations out there and you will find the one you like, but I know you don't want to start searching the web, so I suggest using one of the following two:
+
+* http://streaming.radionomy.com/The-Smooth-Lounge?lang=en-US%2cen%3bq%3d0.8%2cde%3bq%3d0.6
+* http://orange-01.live.sil.at:8000 
+
+Depending on your system or where you live you might have to listen to commercials each time you start those stations. So back to our system.
+Enter the following command to your Raspberry Pi Zeros command line to add the mentioned internet radio station:
+
+`mpc add http://orange-01.live.sil.at:8000`
+
+Now start and stop your playlist in order to check if the music player client is working.
+
+
 # 4. Audio Amplifier
 
 This section cares about increasing the volume of the system. Again we don't want to cause oversleeping. So adding an amplifier will solve this problem and give your project enough power to even use it like a small jukebox. We choose to use the Stereo Audio Amplifier PAM8403 Chip (see [datasheet](http://www.diodes.com/_files/datasheets/PAM8403.pdf)) since it is cheap and easy to use. Consider the following fritzing schematic for wiring information:
