@@ -242,8 +242,10 @@ This section cares about increasing the volume of the system. Again we don't wan
 
 <img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/amp_pwm_audio.png" width="500">
 
+As you can see we are using another Raspberry Pi pin for controlling the amplifier. The yellow wire coming from gpio 12 is connected to the amplifiers switch input pin. Therefore we need to add another line of code to all future python scripts (don't worry we've already done this!) which enables the amplifier by just sending a logical one for _turn on_ and a zero for _turn off_ vice versa. This appears to be handy since you might have noticed the noise produced by the Raspberry Pis pulse width modulation.
+Once you have connected everything your setup should similar to the following one:
 
-
+---image-----
 
 
 _____________________________________________________________________________________________
