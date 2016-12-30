@@ -18,27 +18,27 @@ This step contains the soldering and configuration of the "Alphanumeric Display"
 
 Follow [this nice instructions given by adafruit](https://learn.adafruit.com/14-segment-alpha-numeric-led-featherwing/) for information about the assembly of the display and the FeatherWing. First you need to solder some pins to the FeatherWing:
 
-<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/feather_pins_solder.JPG" width="600">
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/feather_pins_solder.JPG" width="500">
 
 Next you need to plug the display into the FeatherWing board and solder all the pins to the board. Again check the [adafruit tutorial](https://learn.adafruit.com/14-segment-alpha-numeric-led-featherwing/) for details and orientation of the displays assembly.
 
-<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/display_pins_solder.JPG" width="600">
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/display_pins_solder.JPG" width="500">
 
 In order to check the display you need to connect it to the Raspberry Pi. Therefore you might want to grab some wires, preferably multiple colors. But before connecting everything together, we recommend to first take the hole grid board and cut out a whole in the lower center. The hole grid board which we are using is 70mm times 50mm and fits perfectly into the provided case. Use the cordless mill to cut a whole into the board, like shown in this picture:
 
-<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/drill_board_hole.JPG" width="600">
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/drill_board_hole.JPG" width="500">
 
 If you already have printed the case you might take the chance to see if it fits. Put the speaker on the provided cut-out and the hole grid board on top of it. Since those boards are not the highest quality, the position of the four wholes at the edges of the board may vary a bit. Don't worry if two of the holes are not fitting exactly to the corresponding screw holes, everything will be squeezed together in the end, such that the use of two screws will be perfectly fine.
 
-<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/grib_board_in_case.JPG" width="600">
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/grib_board_in_case.JPG" width="500">
 
 Once you are done preparing the hole grid board, soldering the display to the Pi is up next. Grab your colored wires and cut them to a length of about 10cm. Put the display centered into the top row of holes. Check the [adafruit tutorials pinout page](https://learn.adafruit.com/14-segment-alpha-numeric-led-featherwing/pinouts) for details about the wiring. You need to connect four wires: 3.3V; GND and the two I²C pins: SDA and SCL. Consider the following schematic diagram concerning the wiring of the display and the Raspberry Pi:
 
-<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/fritzing_display_zero.jpg" width="600">
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/fritzing_display_zero.jpg" width="500">
 
 Having the display and the raspberry pi successfully soldered and mounted on the hole grid board, your setup should look something like this:
 
-<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/display_zero_board.JPG" width="600">
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/display_zero_board.JPG" width="500">
 
 Now continue installing the corresponding Adafruit library.
 
@@ -80,22 +80,43 @@ and run the following test script:
 If you have done everything right, you should be able to see a text message running through the display. Having trouble lighting up all segments you might want to check all your soldering joints again.
 
 
-# 3. Enable Audio
+# 3. Clone Project Code
+
+In order to test the hardware we are using in the following steps it might be handy to clone the project code of the [smart_alarm github repository](https://github.com/fgebhart/smart_alarm) to your Raspberry Pi first. Make sure you are in the terminal of your Raspberry Pi, whether by using ssh or by simply connecting a screen and keyboard. Establish an internet connection and make sure you are in your home folder by typing `cd`. Run the following command to install git:
+
+`sudo apt-get install git`
+
+Next type:
+
+`git clone https://github.com/fgebhart/smart_alarm.git`
+
+to clone the repository files to your Pi. This might take some minutes.
+
+
+# 4. Enable Audio
+
+## 4.1 Low-Pass-Filter Circuit
 
 You might have noticed the Raspberry Pi Zeros lack of an audio output. Building an alarm clock without any chance of playing sounds might cause a bunch of oversleeps and angry bosses. But don't worry some skillful people already found a hack to cover the lacking audio output. All you need to do is following the [adafruit tutorial of how to Add a Basic Audio Output to Raspberry Pi Zero](https://learn.adafruit.com/adding-basic-audio-ouput-to-raspberry-pi-zero/overview). Using the alternate function of pins 13 and 18 enables the usage of _pulse-width-modulation_. Together with a small _low-pass-filter_ circuit we are able to generate a basic audio output. Consider the following schematic diagram for the wiring of the circuit.
 
-<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/fritzing_pwm_audio_zero.jpg" width="600">
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/fritzing_pwm_audio_zero.jpg" width="500">
 
 You'll need some resistors and capacitors to build the mentioned low-pass-filter. Of course you might just start soldering the circuit to your hole grid board, but we recommend to first us a breadboard to make sure you connect everything right and test the filter. Note that there are two low-pass-filter, each for one audio output, namely _right_ and _left_. There is only a need to have one audio output for this project, since there is just one speaker. On the next couple of pictures you will recognize two low-pass-filters, though. This is just because we had some earlier plans of adding two speakers. So don't worry about it and choose what you need for your project. If you are going to build the alarm clock with just one speaker, one filter (=one audio output) is enough.
 The resistors you need for the low-pass-filter are 150 Ohm and 270 Ohm. The capacitors need to have 10nF and 1µF. Try to find some space on your hole grid board where the resistors and capacitors don't contact the speaker, like shown in the next picture:
 
-<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/pwm_audio_front.JPG" width="600">
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/pwm_audio_front.JPG" width="500">
 
 Solder the wires following the fritzing connection diagram above. Once you are done, your circuit should look something like the next picture. The green wires at the bottom are the one coming from Raspberry Pi zero, the black wires at the top of the image are ground and coming from Pi as well. The green wires at the edge of the board are the audio output coming from the low-pass-filter and will be connected to the amplifier in the next step.
 
-<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/pwm_audio_back.JPG" width="600">
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/pwm_audio_back.JPG" width="500">
 
 Again note, that there is no need for both low-pass-filter, controlling just one speaker requires only one filter.
+
+## 4.2 Testing Sound
+
+Once your circuit is soldered and your alternate pin function is configured via device tree overlay, like described in [this tutorial](https://learn.adafruit.com/adding-basic-audio-ouput-to-raspberry-pi-zero/pi-zero-pwm-audio) you are ready to test, if your Raspberry Pi Zero is capable of playing sound.
+
+
 
 # 4. Audio Amplifier and Speaker
 
@@ -103,7 +124,7 @@ Again note, that there is no need for both low-pass-filter, controlling just one
 
 # 6. Photocell
 
-# 7. Clone Project Code
+
 
 # 8. Configure something
 
