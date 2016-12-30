@@ -147,9 +147,7 @@ Once it is successfully downloaded, change directory and build the files:
 
 Run:
 
-`gpio -v` and
-
-`gpio readall`
+`gpio -v` and `gpio readall`
 
 to check if your installation was successful. Like displayed in the `readall` output you see the function of all pins of your Raspberry Pi Zero:
 
@@ -161,13 +159,13 @@ Change directory to:
 
 Now compile and install the file `gpio_alt.c` by typing:
 
-`gcc -o gpio_alt gpio_alt.c`
+`gcc -o gpio_alt gpio_alt.c
 
-`sudo chown root:root gpio_alt`
+sudo chown root:root gpio_alt
 
-`sudo chmod u+s gpio_alt`
+sudo chmod u+s gpio_alt
 
-`sudo mv gpio_alt /usr/local/bin/`
+sudo mv gpio_alt /usr/local/bin/`
 
 Finally we are able to change the alternate functions of the Pis gpio pins. Like mentioned before we are looking to change the functions of pin 13 and 18 in order to enable PWM. Therefore you need to type:
 
