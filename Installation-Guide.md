@@ -98,7 +98,9 @@ and run the following python script in order to display the time on your alphanu
 
 `python display_time.py`
 
-If you should encounter problems using the [adafruit Python LED Backpack library](https://github.com/adafruit/Adafruit_Python_LED_Backpack) try to recap the instructions in [section 2. Display](#2.-display)
+If you should encounter problems using the [adafruit Python LED Backpack library](https://github.com/adafruit/Adafruit_Python_LED_Backpack) try to recap the instructions in [section 2. Display](#2-display)
+
+where i want to end up: https://github.com/fgebhart/smart_alarm/wiki/Installation-Guide#2-display
 
 
 
