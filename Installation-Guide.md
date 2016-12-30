@@ -204,8 +204,45 @@ now change folder and run omxplayer to play the example audio file:
 `omxplayer example.mp3`
 
 
+## 4.3 Install pygame
 
-# 4. Audio Amplifier and Speaker
+You also need to install the pygame python library in order to play audio files via your python script. Doing so you need to:
+
+`sudo apt-get install python-pygame`
+
+Once this is done you should be able to run the following command:
+
+`python smart_alarm/tests/play_sound.py`
+
+The `play_sound.py` script reads the file in `/home/pi/smart_alarm/smart_alarm/music/Festival.mp3` and uses pygame library to play the `.mp3` file.
+
+
+## 4.4 Install Python Text to Speech
+
+As well as `.mp3` files we want to get the alarm clock speaking. Therefore we need to install the [python text to speech package (pyttsx)](https://pypi.python.org/pypi/pyttsx). But first we have to install pip:
+
+`sudo apt-get install python-pip`
+
+Now install pyttsx and the necessary python-espeak library:
+
+`sudo pip install pyttsx`
+
+`sudo apt-get install python-espeak`
+
+Again test your system by running:
+
+`python smart_alarm/tests/say_text.py`
+
+This script prompts you to enter a text and reads it by using pyttsx and espeak.
+
+
+# 4. Audio Amplifier
+
+
+_____________________________________________________________________________________________
+Fabi schreibt gerade hier! OBEN ^
+#############################################################################################
+
 
 # 5. Button
 
