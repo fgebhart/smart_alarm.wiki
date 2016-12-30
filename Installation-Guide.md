@@ -362,9 +362,11 @@ If you plan to use your device in multiple networks you'll need to configure the
 
 and add additional network connections like this:
 
-<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/multiple_networks.jpg" width="600">
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/multiple_networks.jpg" width="500">
 
 for more information check [this tutorial](http://www.algissalys.com/how-to/how-to-raspberry-pi-multiple-wifi-setup-through-the-command-line).
 
 
 # 10. 3D-Printed Case
+
+3D printing ruuuulez!
