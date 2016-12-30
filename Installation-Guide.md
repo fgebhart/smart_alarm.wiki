@@ -64,6 +64,7 @@ Now continue installing the corresponding Adafruit library.
 Once you are done assembling you need to install the [Adafruit_LED_Backpack library](https://github.com/adafruit/Adafruit_LED_Backpack). First prepare your system by typing:
 
 `sudo apt-get update`
+
 `sudo apt-get install build-essential python-dev`
 
 also you'll need to install the python-smbus and python-imaging libraries:
@@ -141,11 +142,13 @@ Clone the [WiringPi repository](https://git.drogon.net/?p=wiringPi;a=summary) to
 Once it is successfully downloaded, change directory and build the files:
 
 `cd ~/wiringPi`
+
 `./build`
 
 Run:
 
 `gpio -v` and
+
 `gpio readall`
 
 to check if your installation was successful. Like displayed in the `readall` output you see the function of all pins of your Raspberry Pi Zero:
@@ -159,13 +162,17 @@ Change directory to:
 Now compile and install the file `gpio_alt.c` by typing:
 
 `gcc -o gpio_alt gpio_alt.c`
+
 `sudo chown root:root gpio_alt`
+
 `sudo chmod u+s gpio_alt`
+
 `sudo mv gpio_alt /usr/local/bin/`
 
 Finally we are able to change the alternate functions of the Pis gpio pins. Like mentioned before we are looking to change the functions of pin 13 and 18 in order to enable PWM. Therefore you need to type:
 
 `gpio_alt -p 13 -f 0`
+
 `gpio_alt -p 18 -f 5`
 
 Keep in mind, that once you are rebooting your Pi, these functions will be reset to their default function. But don't worry we will cover this concern later by providing a script which is being executed every time on bootup.
@@ -195,6 +202,7 @@ Once your circuit is soldered and your alternate pin function is configured via 
 now change folder and run omxplayer to play the example audio file:
 
 `cd ~/smart_alarm//tests/`
+
 `omxplayer example.mp3`
 
 
