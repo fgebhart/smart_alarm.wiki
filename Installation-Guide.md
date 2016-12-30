@@ -193,7 +193,7 @@ Again note, that there is no need for both low-pass-filter, controlling just one
 
 ## 4.2 Testing Sound
 
-Once your circuit is soldered and your alternate pin function is configured via device tree overlay, like described in [this tutorial](https://learn.adafruit.com/adding-basic-audio-ouput-to-raspberry-pi-zero/pi-zero-pwm-audio) you are ready to test, if your Raspberry Pi Zero is capable of playing sound. Therefore it might be handy to install the omxplayer, by typing: (note: if you did install the Raspbian OS rather than the Lite version, omxplayer is already installed by default)
+Once your circuit is soldered and your alternate pin function is configured via device tree overlay, like described in [this tutorial](https://learn.adafruit.com/adding-basic-audio-ouput-to-raspberry-pi-zero/pi-zero-pwm-audio) you are ready to test your Raspberry Pi Zeros capability of playing sound. Therefore it might be handy to install the omxplayer, by typing: (note: if you did install the Raspbian OS rather than the Lite version, omxplayer is already installed by default)
 
 `sudo apt-get install omxplayer`
 
