@@ -160,11 +160,8 @@ Change directory to:
 Now compile and install the file `gpio_alt.c` by typing:
 
 `gcc -o gpio_alt gpio_alt.c
-
 sudo chown root:root gpio_alt
-
 sudo chmod u+s gpio_alt
-
 sudo mv gpio_alt /usr/local/bin/`
 
 Finally we are able to change the alternate functions of the Pis gpio pins. Like mentioned before we are looking to change the functions of pin 13 and 18 in order to enable PWM. Therefore you need to type:
