@@ -309,7 +309,7 @@ How to stop sounds? - Sure by pushing buttons! Once you woke up you need to stop
 
 <img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/button_debounce_zero.jpg" width="500">
 
-You might choose some space at the bottom of your hole grid board to solder the connections to. Make sure to not get too close to the speaker.
+You might choose some space at the bottom of your hole grid board to solder the connections to. Make sure to not get too close to the speaker. You need two resistors: 1x 1k Ohm and 1x 10k Ohm, one capacitor with 100nF and some wires. Connect everything like shown in the image above. 
 
 
 
