@@ -366,7 +366,22 @@ Once you are satisfied with the connection of your photocell you might want to c
 If you have done everything flawlessly this script should print you your surrounding brightness. Cover the sensor with your fingers and check the data output in your command line.
 
 
-# 8. Configure something
+# 8. Setup Apache Server
+
+............................... consider [this tutorial](https://www.raspberrypi.org/documentation/remote-access/web-server/apache.md)..................
+
+
+# 9. Configure something
+
+## 9. 1 Autostart Script & Environment Variable
+
+## 9.2 Change Hostname
+
+## 9.3 Change Password
+
+## 9.4 something else?
+
+
 
 # X. WiFi-Stick
 
