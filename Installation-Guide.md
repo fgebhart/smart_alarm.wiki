@@ -371,23 +371,34 @@ If you have done everything flawlessly this script should print you your surroun
 ............................... consider [this tutorial](https://www.raspberrypi.org/documentation/remote-access/web-server/apache.md)..................
 
 
-# 9. Configure something
+# 9. Configure Setup
+
+In this section we will explain you the final configurations you have to perform in order to get the system working. This includes system configurations, linking the _autostart.sh_ script to the boot process, changing the Pis hostname in order to provide an easy user access and change your Pis user password for more safety.
 
 ## 9. 1 Autostart Script & Environment Variable
 
+
 ## 9.2 Change Hostname
 
-## 9.3 Change Password
+
+## 9.3 Change Password (Optional)
+
+Changing your user password is easy. Even though this is optional, we recommend doing it. Just type:
+
+`sudo raspi-condig`
+
+Navigate to the option `Change User Password` and follow the instructions. 
+
 
 ## 9.4 something else?
 
 
 
-# X. WiFi-Stick
+# 10. WiFi-Stick
 
 In order to fit the Raspberry Pi Zero in the 3D-printable case and save a lot of space, we have to take apart the USB-WiFi-Stick and solder it to the Pis underneath test pads. But first make sure to configure your WiFi connection before soldering it to the board. Therefore you might use a USB hub to provide multiple USB connections.
 
-## X.1 Configure WiFi 
+## 10.1 Configure WiFi 
 
 Plug in your WiFi stick and establish a connection to your local network. Once this is done type
 
@@ -405,7 +416,7 @@ Replace 'ip-address' in this command by the Pis ip-address. Once this connection
 
 _***CAUTION:*** After soldering a device to the Raspberry Pi Zeros test pads, you will not be able to plugin other USB devices via the micro USB connection anymore. This includes devices like mouse and keyboard, therefore it is important to be capable of using the ssh connection for all further steps in this instruction. If you prefer playing around with multiple USB devices first, you might just postpone this step to the end of this instruction._
 
-## X.2 Take Apart WiFi Stick
+## 10.2 Take Apart WiFi Stick
 
 Like shown on [home of this wiki](https://github.com/fgebhart/smart_alarm/wiki) this project uses the "EDIMAX EW-7811UN Wireless USB Adapter". Of course it should be possible to use just any kind of WiFi USB Stick in this project, but keep in mind that we just tested the one described. 
 
@@ -413,7 +424,7 @@ Now take apart the WiFi-stick by ..................................... like show
 
 _***PICTURE: TAKE APART WIFI STICK***_
 
-## X.3 Soldering to Pis Test Pads
+## 10.3 Soldering to Pis Test Pads
 
 After taking apart the WiFi-stick you'll need to cut four wires to a length of about 4cm. Solder the USB connections to the Raspberry Pi Zero test pads like shown in the picture:
 
@@ -423,7 +434,7 @@ Again, keep in mind, that it will not be possible to connect additional USB devi
 
 `sudo apt-get update` and `sudo apt-get upgrade`.
 
-## X.4 Configuring Multiple WiFi Connections (Optional)
+## 10.4 Configuring Multiple WiFi Connections (Optional)
 
 If you plan to use your device in multiple networks you'll need to configure them first. By just using one WiFi connection you might just skip this step. Adding additional network connections you need to modify the file `/etc/wpa_supplicant/wpa_supplicant.conf`. Therefore type:
 
@@ -436,6 +447,6 @@ and add additional network connections like this:
 for more information check [this tutorial](http://www.algissalys.com/how-to/how-to-raspberry-pi-multiple-wifi-setup-through-the-command-line).
 
 
-# 10. 3D-Printed Case
+# 11. 3D-Printed Case
 
 3D printing ruuuulez!
