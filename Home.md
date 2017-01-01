@@ -10,7 +10,7 @@ This wiki provides an instruction of how to set up the smart alarm project. It i
 
 See the following table of content for all information in this wiki:
 
-# [Installation Guide](Installation-Guide):
+# [Installation Guide](Installation-Guide)
 
 1. Raspberry Pi Zero running Raspbian
 2. WiFi-Stick
@@ -39,15 +39,15 @@ In order to complete the project you need the following (or similar) things:
 * **Screws**: 4x M2 6mm, 4x M2.5 6mm, 4x M2.5 16mm
 * Resistors, Capacitors, Wires, ...
 
-## Wiring of the Setup:
+## Wiring of the Setup
 
 This image shows the complete wiring of the overall smart_alarm project. Swap the breadboard with the mentioned hole grid board and you will be able to fit everything into the provided 3D-printable case.
 
-<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/fritzing_smart_alarm_complete.png" width="500">
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/fritzing_smart_alarm_complete.png" width="600">
 
 
-## Raspberry Pi Zero GPIO Connections:
+## Raspberry Pi Zero GPIO Connections
 
 Consider this image for understanding the connection of the Raspberry PI GPIO connections:
 
-<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/zero_gpio_connection.png" width="500">
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/zero_gpio_connection.png" width="700">
