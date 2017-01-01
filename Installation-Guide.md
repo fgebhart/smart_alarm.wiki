@@ -368,7 +368,15 @@ If you have done everything flawlessly this script should print you your surroun
 
 # 8. Setup Apache Server
 
+blabla
+
+## 8.1 Installation of Apache Server
+
 ............................... consider [this tutorial](https://www.raspberrypi.org/documentation/remote-access/web-server/apache.md)..................
+
+## 8.2 Testing the Apache Server
+
+--------------------------SCREENSHOT OF HTML GUI WEBBROWSER PAGE--------------------------------
 
 
 # 9. Configure Setup
