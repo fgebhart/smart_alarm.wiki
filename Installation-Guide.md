@@ -350,7 +350,7 @@ Since both photocell and button do not consume much power at all, connecting bot
 
 ---------------PICTURE PHOTOCELL SOLDERING BACK------------------------------
 
-Make sure to use wires with a length of about 15cm in order to install the photocell in the top of the case. If the photocell should not fit into the provided hole you might use a sharp knife to slightly enlarge the holes. Take a pen (or some other thin tool) and press the photocell into the flat laying case. The wires can be arranged through the provided slit in the wall between top and body of the case. In the end your installing and wiring should look similar to the following picture:
+Make sure to use wires with a length of about 15cm in order to install the photocell in the top of the case. If the photocell should not fit into the provided hole you might use a sharp knife to slightly enlarge the holes. Take a pen (or some other thin tool) and press the photocell into the flat laying case. The wires can be arranged through the provided slit in the wall between top and body of the case. In the end your installation and wiring should look similar to the following picture:
 
 --------------PICTURE PHOTOCELL INSIDE TOP OF THE CASE------------------------
 
