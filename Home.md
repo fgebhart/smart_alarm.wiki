@@ -43,7 +43,7 @@ In order to complete the project you need the following (or similar) things:
 
 This image shows the complete wiring of the overall smart_alarm project. Swap the breadboard with the mentioned hole grid board and you will be able to fit everything into the provided 3D-printable case.
 
-<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/fritzing_smart_alarm_complete.png" width="600">
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/fritzing_smart_alarm_complete.png" width="700">
 
 
 ## Raspberry Pi Zero GPIO Connections
