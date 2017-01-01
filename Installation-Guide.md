@@ -342,11 +342,28 @@ Ok, I think we organized the _wake-up-process_ quite well, let's now care about 
 
 ## 7.1 Connecting the Photocell
 
+Consider the following fritzing schematic for connecting the photocell to your setup. Note that this graphic is the complete and final wiring of the overall smart alarm project.
+
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/fritzing_smart_alarm_complete.png" width="500">
+
+Since both photocell and button do not consume much power at all, connecting both to the same power supply pin and ground pin of the Raspberry Pi Zero is possible. You can do this by connecting the photocell wires to the soldering joint at the button on the lower edge of the hole grid board. Your connections should look similar to this one:
+
+---------------PICTURE PHOTOCELL SOLDERING BACK------------------------------
+
+Make sure to use wires with a length of about 15cm in order to install the photocell in the top of the case. If the photocell should not fit into the provided hole you might use a sharp knife to slightly enlarge the holes. Take a pen (or some other thin tool) and press the photocell into the flat laying case. The wires can be arranged through the provided slit in the wall between top and body of the case. In the end your installing and wiring should look similar to the following picture:
+
+--------------PICTURE PHOTOCELL INSIDE TOP OF THE CASE------------------------
 
 
 ## 7.2 Testing the Photocell
 
+Once you are satisfied with the connection of your photocell you might want to check it. Therefore navigate to the `/tests` folder and run the following python script, by typing:
 
+`cd ~/smart_alarm/tests/`
+
+`python reading_brightness.py`
+
+If you have done everything flawlessly this script should print you your surrounding brightness. Cover the sensor with your fingers and check the data output in your command line.
 
 
 # 8. Configure something
