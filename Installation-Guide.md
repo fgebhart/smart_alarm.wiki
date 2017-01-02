@@ -368,15 +368,33 @@ If you have done everything flawlessly this script should print you your surroun
 
 # 8. Setup Apache Server
 
-blabla
 
 ## 8.1 Installation of Apache Server
+To install the apache server on the raspberry pi zero please follow the steps in [this tutorial](https://www.raspberrypi.org/documentation/remote-access/web-server/apache.md).
+`sudo apt-get install apache2 -y`
 
-............................... consider [this tutorial](https://www.raspberrypi.org/documentation/remote-access/web-server/apache.md)..................
+ Due the fact that we ware using python scripts on the server, its necessary to install the wsgi module for apache:
+`sudo apt-get install libapache2-mod-wsgi`
 
-## 8.2 Testing the Apache Server
+Usually the module gets automatically  enabled if installed, if not please run following line:
+`sudo a2enmod wsgi` 
 
---------------------------SCREENSHOT OF HTML GUI WEBBROWSER PAGE--------------------------------
+Further Information about the wsgi module can be found [here](http://modwsgi.readthedocs.io/en/develop/index.html)
+
+## 8.2 Configure the apache server
+The next step will be the configuration of the apache server. Since apache doesn’t have access to the environment variables of the system, we have to declare them separately. Therefore you can add the follwing lines at the end of the file /etc/apache2/envars:
+`# Set smart alarm path variables
+export smart_alarm_path=/home/pi/smart_alarm/smart_alarm`
+
+An example how the file should look like can be found under smart_alarm/misc/apache.
+
+After that we can use the variable in the apache config files. The goal is, that our python_server.py script is getting executed, when the server is called in a web browser. The easiest way to achieve this is to replace /etc/apache2/sites-available/000-default.conf with our 000-default.conf under smart_alarm/misc/apache:
+
+`sudo cp smart_alarm/misc/apache/000-defaul.conf /etc/apache2/sites-available`
+
+The last thing we have to do is giving the apache server the right to change the data.xml file. Usually the apache server has its own user “www-data”. There are many different ways to give “www-data” write permission for the file. The easiest way, but maybe not the securest one, would be to allow everybody to change the file. This can be done in the folder /smart_alarm/smart_alarm/with following lines:
+
+`sudo chmod o+w data.xml`
 
 
 # 9. Configure Setup
