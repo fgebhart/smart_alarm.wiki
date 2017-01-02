@@ -286,7 +286,7 @@ Once you have connected everything your setup should look similar to the followi
 
 Again run one of the following command in order to test the volume of your system:
 
-* `omxplayer ~/smart_alarm/test/example001.mp3`
+* `omxplayer ~/smart_alarm/test/example.mp3`
 * `python ~/smart_alarm/test/play_sound.py`
 * `python ~/smart_alarm/test/say_text.py`
 
@@ -313,7 +313,7 @@ All of you who have been working with buttons already might know about bouncing 
 
 <img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/button_debounce_zero.jpg" width="500">
 
-You might choose some space at the bottom of your hole grid board to solder the connections to. Make sure to not get too close to the speaker. You need two resistors: 1x 1k Ohm and 1x 10k Ohm, one capacitor with 100nF and some wires. Connect everything like shown in the image above. The 1k Ohm resistor is connected between the two red wires, the 10k Ohm resistor is connected between the yellow and black wires. Your soldering on the hole grid board should like the following picture. On the front:
+You might choose some space at the bottom of your hole grid board to solder the connections to. Make sure not to get too close to the speaker. You need two resistors: 1x 1k Ohm and 1x 10k Ohm, one capacitor with 100nF and some wires. Connect everything like shown in the image above. The 1k Ohm resistor is connected between the two red wires, the 10k Ohm resistor is connected between the yellow and black wires. Your soldering on the hole grid board should look like the following picture. On the front:
 
 <img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/button_debounce_front.JPG" width="500">
 
@@ -350,7 +350,7 @@ Since both photocell and button do not consume much power at all, connecting bot
 
 <img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/photocell_soldering.JPG" width="300">
 
-Make sure to use wires with a length of about 15cm in order to install the photocell in the top of the case. If the photocell should not fit into the provided hole you might use a sharp knife to slightly enlarge the holes. Take a pen (or some other thin tool) and press the photocell into the flat laying case. The wires can be arranged through the provided slit in the wall between top and body of the case. In the end your installation and wiring should look similar to the following picture:
+Make sure to use wires with a length of about 15cm in order to install the photocell in the top of the case. If the photocell doesn't fit into the provided hole you might use a sharp knife to slightly enlarge the holes. Take a pen (or some other thin tool) and press the photocell into the flat laying case. The wires can be arranged through the provided slit in the wall between top and body of the case. In the end your installation and wiring should look similar to the following picture:
 
 <img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/photocell_in_case.JPG" width="500">
 
@@ -375,15 +375,15 @@ The plain installation command is:
 
 `sudo apt-get install apache2 -y`
 
- Due the fact that we ware using python scripts on the server, its necessary to install the wsgi module for apache:
+ Due the fact that we are using python scripts on the server, it is necessary to install the wsgi module for apache:
 
 `sudo apt-get install libapache2-mod-wsgi`
 
-Usually the module gets automatically  enabled if installed, if not please run following line:
+Usually the module gets automatically  enabled if installed, if not please run the following line:
 
 `sudo a2enmod wsgi` 
 
-Further Information about the wsgi module can be found [here](http://modwsgi.readthedocs.io/en/develop/index.html)
+Further Information about the wsgi module can be found [here](http://modwsgi.readthedocs.io/en/develop/index.html).
 
 ## 8.2 Configuration of the Apache server
 The next step will be the configuration of the apache server. Since apache doesn’t have access to the environment variables of the system, we have to declare them separately. Therefore you can add the follwing lines at the end of the file /etc/apache2/envars:
@@ -392,13 +392,13 @@ The next step will be the configuration of the apache server. Since apache doesn
 
 `export smart_alarm_path=/home/pi/smart_alarm/smart_alarm`
 
-An example how the file should look like can be found under smart_alarm/misc/apache.
+An example how the file should look like can be found under smart_alarm/misc/apache in the repository.
 
 After that we can use the variable in the apache config files. The goal is, that our python_server.py script is getting executed, when the server is called in a web browser. The easiest way to achieve this is to replace /etc/apache2/sites-available/000-default.conf with our 000-default.conf under smart_alarm/misc/apache:
 
 `sudo cp smart_alarm/misc/apache/000-defaul.conf /etc/apache2/sites-available`
 
-Basically it links the root directory of the server "/" to the python script and it gives the apache server the reading permissions for this folder.
+Basically it links the root directory of the server "/" to the python script and grants the apache server the reading permissions for this folder.
 The last thing we have to do is giving the apache server the right to change the data.xml file. Usually the apache server has its own user “www-data”. There are many different ways to give “www-data” writing permission for the file. The easiest way, but maybe not the securest one, would be to allow everybody to change the file. This can be done in the folder /smart_alarm/smart_alarm/with following lines:
 
 `sudo chmod o+w data.xml`
@@ -419,13 +419,13 @@ On a mobile phone:
 In this section we will explain you the final configurations you have to perform in order to get the system working. This includes system configurations, linking the _autostart.sh_ script to the boot process, changing the Pis hostname in order to provide an easy user access and change your Pis user password for more safety.
 
 ## 9. 1 Autostart Script & Environment Variable
-We’re needing the path to the folder containing the python scripts in some places. Therefore we have to define the environment variable “smart_alarm_path”. The standard way is defining the variable in /etc/environment. To do this just add following line at the end of the file:
+We need the path to the folder containing the python scripts in some places. Therefore we have to define the environment variable “smart_alarm_path”. The standard way is defining the variable in /etc/environment. To do this just add the following line at the end of the file:
 
 `smart_alarm_path=”/path/to/smart_alarm/smart_alarm”`
 
 The default path would be “/home/pi/smart_alarm/smart_alarm”
 
-Besides the apache web server, which should always running, the smart_alarm script also should be active after booting. To archive this, the autostart.sh script should be executed automatically after booting. This can be done by added following two lines at the ent of the file /etc/rc.local:
+Besides the apache web server, which should always be running, the smart_alarm script also should be active after booting. To achieve this, the autostart.sh script should be executed automatically after booting. This can be done by adding following two lines at the end of the file /etc/rc.local:
 
 `. /etc/environment`
 
@@ -433,12 +433,12 @@ Besides the apache web server, which should always running, the smart_alarm scri
 
 ## 9.2 Change Hostname (Optional)
 
-We want to reach our Raspberry Pi Zero as easy as possible. Therefore we need to change the Pis hostname. Doing so we are able to simply type the Pis hostname in our smartphones (or any other computers) browser.
+We want to establish a connection to our Raspberry Pi Zero as easy as possible. Therefore we need to change the Pis hostname. Doing so we are able to simply type the Pis hostname in our smartphones (or any other computers) browser.
 In order to change your Pis hostname we recommend following [this tutorial](http://www.howtogeek.com/167195/how-to-change-your-raspberry-pi-or-other-linux-devices-hostname/). First you need to edit the following file by typing:
 
 `sudo nano /etc/hosts`
 
-Here you need to edit the last line which starts with `127.0.1.1`. Remove the current hostname `raspberrypi` and add whatever name you want to give your system. Now edit the file /etc/hostname by typing:
+Here you need to edit the last line which starts with `127.0.1.1`. Remove the current hostname `raspberrypi` and add whatever name you want to give to your system. Now edit the file /etc/hostname by typing:
 
 `sudo nano /etc/hostname`
 
@@ -476,7 +476,7 @@ navigate to the `Advanced Options` menu and enable the ssh connection. `sudo reb
 
 `ssh pi@ip-address`
 
-Replace 'ip-address' in this command by the Pis ip-address. Once this connection is established reboot your Pi in order to see if it connects to the configured network automatically. Now shutdown your Pi, unplug all devices and prepare your solder iron.
+Replace 'ip-address' in this command by the Pis ip-address or its hostname. Once this connection is established reboot your Pi in order to see if it connects to the configured network automatically. Now shutdown your Pi, unplug all devices and prepare your solder iron.
 
 _***CAUTION:*** After soldering a device to the Raspberry Pi Zeros test pads, you will not be able to plugin other USB devices via the micro USB connection anymore. This includes devices like mouse and keyboard, therefore it is important to be capable of using the ssh connection for all further steps in this instruction. If you prefer playing around with multiple USB devices first, you might just postpone this step to the end of this instruction._
 
@@ -513,7 +513,7 @@ for more information check [this tutorial](http://www.algissalys.com/how-to/how-
 
 # 11. 3D-Printed Case
 
-Once you are done building and configuring your setup you are ready to install it to the 3D printed case. The design of the case has been evaluated many times, such that you do not need to print support material at all and in the end all hardware parts perfectly fit into the body of the case.
+Once you are done building and configuring your setup you are ready to install it to the 3D printed case. The design of the case has been evaluated many times, such that you do not need to print support material at all and in the end all hardware parts fit into the body of the case perfectly.
 
 <img src="https://github.com/fgebhart/smart_alarm/blob/master/3d-print/pics/case_assembly2.jpg" width="500">
 
@@ -521,7 +521,7 @@ Once you are done building and configuring your setup you are ready to install i
 
 See the following link to the 3D model at thingiverse:
 
-------------------THINGIVERSE LINK----------------------------
+http://www.thingiverse.com/thing:2009740
 
 I hope you like the design. We really would appreciate all kinds of improvement ideas, just comment or contact via thingiverse.
 
@@ -536,8 +536,8 @@ For the installation of the hardware parts in the case and the assembly of the c
 * 4 x M2.5 screws length: 6mm (Raspberry Pi Zero)
 * 4 x M2.5 screws length: 16mm (case itself) 
 
-After printing the case you might need to remove overlapping material in order to achieve a better fitting. First put the speaker on the provided circular hole. Then try to fit the hole grid board together with the display into the provided slot. You might need to move the display slightly to all sides until it will 'click' into the case. Now put the hole grid board on top of everything. Make sure to not bend any wires too much when tightening the screws for the hole grid board. Slightly insert the button and the photocell.
-Afterwards lay down the back part next to the front part and find the right position for the Raspberry Pi Zero. Use the M2.5 screws and mount the Pi Zero the back of the case. Before closing the case make sure the WiFi board and amplifier are positioned on the side, so you are able to close the case.
+After printing the case you might need to remove overlapping material in order to achieve a better fitting. First put the speaker on the provided circular hole. Then try to fit the hole grid board together with the display into the provided slot. You might need to move the display slightly to all sides until it will 'click' into the case. Now put the hole grid board on top of everything. Make sure not to bend any wires too much when tightening the screws for the hole grid board. Slightly insert the button and the photocell.
+Afterwards lay down the back part next to the front part and find the right position for the Raspberry Pi Zero. Use the M2.5 screws and mount the Pi Zero to the back of the case. Before closing the case make sure the WiFi board and amplifier are positioned on the side, so you are able to close the case.
 In the end use the long (16mm) M2.5 screws to tighten the back to the front. Finally you are done building the smart_alarm project and may start applying the program code to your needs.
 
 <img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/final_in_case.JPG" width="500">
@@ -554,6 +554,8 @@ Once you completed step [9.2 Change Hostname](https://github.com/fgebhart/smart_
 `your-pis-hostname`
 
 in your browser. If your browser now starts your search-engine to search the web for your pis hostname you need to `http://` in front of the hostname. If your apache server is set up and configured to point to the `python_server.py` script you should be able to see the graphical user interface of the smart alarm project. Start playing around a little to get familiar with all the options and possibilities.
+
+_**Note**: On smartphones you are able to create shortcuts pointing to the desired webpage for your home screen. It appears like a separate APP and might be handy for an easier configuration of your smart alarm._
 
 Make sure to add some of your favorite wake-up-music to your Raspberry Pi at `/home/pi/smart_alarm/music/` as well as adding your favorite radio station to the music player clients playlist, like described in step [4.5 Install Music Player Client & Daemon](https://github.com/fgebhart/smart_alarm/wiki/Installation-Guide#45-install-music-player-client--daemon).
 
