@@ -459,6 +459,8 @@ for more information check [this tutorial](http://www.algissalys.com/how-to/how-
 
 Once you are done building and configuring your setup you are ready to install it to the 3D printed case. The design of the case has been evaluated many times, such that you do not need to print support material at all and in the end all hardware parts perfectly fit into the body of the case.
 
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/3d-print/pics/case_assembly2.jpg" width="500">
+
 ## 11.1 Download and Print the 3D-Model
 
 See the following link to the 3D model at thingiverse:
