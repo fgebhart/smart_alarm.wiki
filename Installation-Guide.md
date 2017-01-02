@@ -370,18 +370,22 @@ If you have done everything flawlessly this script should print you your surroun
 
 
 ## 8.1 Installation of Apache Server
-To install the apache server on the raspberry pi zero please follow the steps in [this tutorial](https://www.raspberrypi.org/documentation/remote-access/web-server/apache.md).
+To install the apache server on the raspberry pi zero please follow the steps in [this tutorial](https://www.raspberrypi.org/documentation/remote-access/web-server/apache.md). 
+The plain installation command is:
+
 `sudo apt-get install apache2 -y`
 
  Due the fact that we ware using python scripts on the server, its necessary to install the wsgi module for apache:
+
 `sudo apt-get install libapache2-mod-wsgi`
 
 Usually the module gets automatically  enabled if installed, if not please run following line:
+
 `sudo a2enmod wsgi` 
 
 Further Information about the wsgi module can be found [here](http://modwsgi.readthedocs.io/en/develop/index.html)
 
-## 8.2 Configure the apache server
+## 8.2 Configuration of the Apache server
 The next step will be the configuration of the apache server. Since apache doesn’t have access to the environment variables of the system, we have to declare them separately. Therefore you can add the follwing lines at the end of the file /etc/apache2/envars:
 `# Set smart alarm path variables
 export smart_alarm_path=/home/pi/smart_alarm/smart_alarm`
@@ -396,6 +400,14 @@ The last thing we have to do is giving the apache server the right to change the
 
 `sudo chmod o+w data.xml`
 
+## 8.2 Testing of the Apache server
+On a PC:
+
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/Screenshot.jpg width="500">
+
+On a mobile phone:
+
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/Screenshot_2017-01-02-13-48-40.png width="500">
 
 # 9. Configure Setup
 
