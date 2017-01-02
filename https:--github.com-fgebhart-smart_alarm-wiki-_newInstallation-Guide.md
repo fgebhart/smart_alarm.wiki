@@ -367,7 +367,7 @@ If you have done everything flawlessly this script should print you your surroun
 
 
 # 8. Setup Apache Server
-
+One of our goals was to keep the design of the clock as simple as possible. As a result we had to find a way to configure the clock without the use of more than one button. Therefore we are using an apache webserver on the raspberry pi to set the alarm time, the type of content which is played and many more options.
 
 ## 8.1 Installation of Apache Server
 To install the apache server on the raspberry pi zero please follow the steps in [this tutorial](https://www.raspberrypi.org/documentation/remote-access/web-server/apache.md). 
