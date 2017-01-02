@@ -3,7 +3,7 @@ The following steps will provide a precise instruction of how to complete the sm
 
 # 1. Raspberry Pi Zero running Raspbian
 
-In order to complete this project you need to set up a Raspberry Pi running Raspbian (Lite), the Debian version of Raspberry Pi. Sure you might use different Raspberry Pis and a different OS, but therefore you might need to modify your system somewhat. For example if you want to use Raspberry Pi 3 you don't have to buy and use an additional WiFi-stick, might just use the on-board audio output, but might not be able to use the given 3D-printable case. So by changing some parts of this project you got to keep in mind that this instruction is based on using Raspberry Pi Zero.
+In order to complete this project you need to set up a Raspberry Pi running Raspbian (Lite), the Debian version of Raspberry Pi. Sure you might use different Raspberry Pis and a different OS, but therefore you might need to modify your system somehow. For example if you want to use Raspberry Pi 3 you don't have to buy and use an additional WiFi-stick, might just use the on-board audio output, but might not be able to use the provided 3D-printable case. So by changing some parts of this project you got to keep in mind that this instruction is based on using Raspberry Pi Zero.
 
 ## 1.1 Installing Raspbian
 
@@ -40,11 +40,11 @@ Next you need to plug the display into the FeatherWing board and solder all the 
 
 <img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/display_pins_solder.JPG" width="500">
 
-In order to check the display you need to connect it to the Raspberry Pi. Therefore you might want to grab some wires, preferably multiple colors. But before connecting everything together, we recommend to first take the hole grid board and cut out a whole in the lower center. The hole grid board which we are using is 70mm times 50mm and fits perfectly into the provided case. Use the cordless mill to cut a whole into the board, like shown in this picture:
+In order to check the display you need to connect it to the Raspberry Pi. Therefore you might want to grab some wires, preferably multiple colors. But before connecting everything together, we recommend to first take the hole grid board and cut out a hole in the lower center. The hole grid board which we are using is 70mm times 50mm and fits perfectly into the provided case. Use the cordless mill to cut a hole into the board, like shown in this picture:
 
 <img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/drill_board_hole.JPG" width="500">
 
-If you already have printed the case you might take the chance to see if it fits. Put the speaker on the provided cut-out and the hole grid board on top of it. Since those boards are not the highest quality, the position of the four wholes at the edges of the board may vary a bit. Don't worry if two of the holes are not fitting exactly to the corresponding screw holes, everything will be squeezed together in the end, such that the use of two screws will be perfectly fine.
+If you already have printed the case you might take the chance to see if it fits. Put the speaker on the provided cut-out and the hole grid board on top of it. Since those boards are not the highest quality, the position of the four holes at the edges of the board may vary a bit. Don't worry if two of the holes are not fitting exactly to the corresponding screw holes, everything will be squeezed together in the end, such that the use of two screws will be perfectly fine.
 
 <img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/grib_board_in_case.JPG" width="500">
 
@@ -73,7 +73,7 @@ also you'll need to install the python-smbus and python-imaging libraries:
 
 In your Raspberry Pis home folder type:
 
-`https://github.com/adafruit/Adafruit_Python_LED_Backpack.git`
+`git clone https://github.com/adafruit/Adafruit_Python_LED_Backpack.git`
 
 in order to clone the Adafruit github repository to your Pi. Unzip the file, navigate inside the library's directory and execute the setup.py file:
 
@@ -180,7 +180,7 @@ Using the alternate function of pins 13 and 18 enables the usage of _pulse-width
 
 <img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/fritzing_pwm_audio_zero.jpg" width="500">
 
-You'll need some resistors and capacitors to build the mentioned low-pass-filter. Of course you might just start soldering the circuit to your hole grid board, but we recommend to first us a breadboard to make sure you connect everything right and test the filter. Note that there are two low-pass-filter, each for one audio output, namely _right_ and _left_. There is only a need to have one audio output for this project, since there is just one speaker. On the next couple of pictures you will recognize two low-pass-filters, though. This is just because we had some earlier plans of adding two speakers. So don't worry about it and choose what you need for your project. If you are going to build the alarm clock with just one speaker, one filter (=one audio output) is enough.
+You'll need some resistors and capacitors to build the mentioned low-pass-filter. Of course you might just start soldering the circuit to your hole grid board, but we recommend to first use a breadboard to make sure you connect everything right and test the filter. Note that there are two low-pass-filter, each for one audio output, namely _right_ and _left_. There is only a need to have one audio output for this project, since there is just one speaker. On the next couple of pictures you will recognize two low-pass-filters, though. This is just because we had some earlier plans of adding two speakers. So don't worry about it and choose what you need for your project. If you are going to build the alarm clock with just one speaker, one filter (=one audio output) is enough.
 The resistors you need for the low-pass-filter are 150 Ohm and 270 Ohm. The capacitors need to have 10nF and 1µF. Try to find some space on your hole grid board where the resistors and capacitors don't contact the speaker, like shown in the next picture:
 
 <img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/pwm_audio_front.JPG" width="500">
