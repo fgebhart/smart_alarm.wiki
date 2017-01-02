@@ -484,3 +484,9 @@ After printing the case you might need to remove overlapping material in order t
 Afterwards lay down the back part next to the front part and find the right position for the Raspberry Pi Zero. Use the M2.5 screws and mount the Pi Zero the back of the case. Before closing the case make sure the WiFi board and amplifier are positioned on the side, so you are able to close the case.
 In the end use the long (16mm) M2.5 screws to tighten the back to the front. Finally you are done building the smart_alarm project and may start applying the program code to your needs.
 
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/final_in_case.JPG" width="500">
+
+
+# 12. Getting Started
+
+
