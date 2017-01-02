@@ -489,4 +489,16 @@ In the end use the long (16mm) M2.5 screws to tighten the back to the front. Fin
 
 # 12. Getting Started
 
+Congratulations! You're done building your own smart_alarm IoT alam clock. Plug in your power supply and watch your alarm clock booting up. The `autostart.sh` script should be started automatically on each boot. Therefore the apache2 server and the `smart_alarm.py` script should be started as well. Now you are able to set your alarm via your mobile phone, laptop or any other computer connected to your home wifi. Open your browser and type:
+
+`http://ip-address-of-your-pi`
+
+Once you completed step [9.2 Change Hostname](https://github.com/fgebhart/smart_alarm/wiki/Installation-Guide#92-change-hostname) you are as well able to simply type:
+
+`your-pis-hostname`
+
+in your browser. If your browser now starts your search-engine to search the web for your pis hostname you need to `http://` in front of the hostname. If your apache server is set up and configured to point to the `python_server.py` script you should be able to see the graphical user interface of the smart alarm project. Start playing around a little to get familiar with all the options and possibilities.
+
+Make sure to add some of your favorite wake-up-music to your Raspberry Pi at `/home/pi/smart_alarm/music/` as well as adding your favorite radio station to the music player clients playlist, like described in step [4.5 Install Music Player Client & Daemon](https://github.com/fgebhart/smart_alarm/wiki/Installation-Guide#45-install-music-player-client--daemon).
+
 
