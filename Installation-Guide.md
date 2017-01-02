@@ -496,7 +496,7 @@ After taking apart the WiFi-stick you'll need to cut four wires to a length of a
 
 Again, keep in mind, that it will not be possible to connect additional USB devices to the Pis micro USB connection after using the USB test pads. Once the soldering is done, plug in the Pis power supply and check if the connection is working. The WiFi-stick should start blinking a few seconds after plugging in the power supply. Wait until booting is done and establish a WiFi ssh connection. All further steps will be based on using a ssh connection like this. In order to check your internet connection and update your Pi to the latest Raspbian version, type:
 
-`sudo apt-get update` and `sudo apt-get upgrade`.
+`sudo apt-get update` and `sudo apt-get upgrade`
 
 ## 10.4 Configuring Multiple WiFi Connections (Optional)
 
