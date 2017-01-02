@@ -398,11 +398,14 @@ After that we can use the variable in the apache config files. The goal is, that
 
 `sudo cp smart_alarm/misc/apache/000-defaul.conf /etc/apache2/sites-available`
 
-The last thing we have to do is giving the apache server the right to change the data.xml file. Usually the apache server has its own user “www-data”. There are many different ways to give “www-data” write permission for the file. The easiest way, but maybe not the securest one, would be to allow everybody to change the file. This can be done in the folder /smart_alarm/smart_alarm/with following lines:
+Basically it links the root directory of the server "/" to the python script and it gives the apache server the reading permissions for this folder.
+The last thing we have to do is giving the apache server the right to change the data.xml file. Usually the apache server has its own user “www-data”. There are many different ways to give “www-data” writing permission for the file. The easiest way, but maybe not the securest one, would be to allow everybody to change the file. This can be done in the folder /smart_alarm/smart_alarm/with following lines:
 
 `sudo chmod o+w data.xml`
 
 ## 8.2 Testing of the Apache server
+After that you should see the following webpage if you call the ip address of the raspberry pi zero in web browser.
+
 On a PC:
 
 <img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/Screenshot.jpg" width="500">
