@@ -559,13 +559,12 @@ _**Note**: On smartphones you are able to create shortcuts pointing to the desir
 
 Make sure to add some of your favorite wake-up-music to your Raspberry Pi at `/home/pi/smart_alarm/music/` as well as adding your favorite radio station to the music player clients playlist, like described in step [4.5 Install Music Player Client & Daemon](https://github.com/fgebhart/smart_alarm/wiki/Installation-Guide#45-install-music-player-client--daemon).
 
-Finally you got everything set up! Feel free to adapt the coding and the hardware to your needs. We already had tons of ideas which features we also could add to the project. In order to leave space for _your_ improvements we decided to not add too many features. But if you are looking for some inspiration check the following list of possible future features:
+Finally you got everything set up! Feel free to adapt the coding and the hardware to your needs. We already had tons of ideas which features we also could add to the project. In order to leave space for _your_ improvements we decided not to add too many features. But if you are looking for some inspiration check the following list of possible future features:
 
 * Speech Recognition
-* Wake with light (add ultra light LED)
+* Wake with light (add ultra bright LED)
 * Add battery for mobile usage
 * Usage as Jukebox (add stereo, increase max volume)
-* Add menu function when pressing the button while there is no alarm
 * ...
 
-We hope you like our project and have fun building and coding! We appreciate any kind of support. Let us know it you want to participate in this project and contribute to our repository.
+We hope you like our project and have fun building and coding it! We appreciate any kind of support. Let us know it you want to participate in this project and contribute to our repository.
