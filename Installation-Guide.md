@@ -404,11 +404,11 @@ The last thing we have to do is giving the apache server the right to change the
 ## 8.2 Testing of the Apache server
 On a PC:
 
-<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/Screenshot.jpg width="500">
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/Screenshot.jpg" width="500">
 
 On a mobile phone:
 
-<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/Screenshot_2017-01-02-13-48-40.png width="500">
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/Screenshot_2017-01-02-13-48-40.png" width="500">
 
 # 9. Configure Setup
 
