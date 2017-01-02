@@ -388,9 +388,9 @@ Further Information about the wsgi module can be found [here](http://modwsgi.rea
 ## 8.2 Configuration of the Apache server
 The next step will be the configuration of the apache server. Since apache doesn’t have access to the environment variables of the system, we have to declare them separately. Therefore you can add the follwing lines at the end of the file /etc/apache2/envars:
 
-`# Set smart alarm path variables
+`# Set smart alarm path variables`
 
-export smart_alarm_path=/home/pi/smart_alarm/smart_alarm`
+`export smart_alarm_path=/home/pi/smart_alarm/smart_alarm`
 
 An example how the file should look like can be found under smart_alarm/misc/apache.
 
@@ -409,7 +409,7 @@ On a PC:
 
 On a mobile phone:
 
-<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/Screenshot_2017-01-02-13-48-40.png" width="500">
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/Screenshot_2017-01-02-13-48-40.png" width="350">
 
 # 9. Configure Setup
 
