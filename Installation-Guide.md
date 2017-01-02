@@ -348,11 +348,11 @@ Consider the following fritzing schematic for connecting the photocell to your s
 
 Since both photocell and button do not consume much power at all, connecting both to the same power supply pin and ground pin of the Raspberry Pi Zero is possible. You can do this by connecting the photocell wires to the soldering joint at the button on the lower edge of the hole grid board. Your connections should look similar to this one:
 
----------------PICTURE PHOTOCELL SOLDERING BACK------------------------------
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/photocell_soldering.JPG" width="500">
 
 Make sure to use wires with a length of about 15cm in order to install the photocell in the top of the case. If the photocell should not fit into the provided hole you might use a sharp knife to slightly enlarge the holes. Take a pen (or some other thin tool) and press the photocell into the flat laying case. The wires can be arranged through the provided slit in the wall between top and body of the case. In the end your installation and wiring should look similar to the following picture:
 
---------------PICTURE PHOTOCELL INSIDE TOP OF THE CASE------------------------
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/photocell_in_case.JPG" width="500">
 
 
 ## 7.2 Testing the Photocell
