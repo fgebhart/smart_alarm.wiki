@@ -19,6 +19,7 @@ See the following table of content for all information in this wiki:
 9. [Configure Setup](https://github.com/fgebhart/smart_alarm/wiki/Installation-Guide#9-configure-setup)
 10. [WiFi Stick](https://github.com/fgebhart/smart_alarm/wiki/Installation-Guide#10-wifi-stick)
 11. [3D-Printed Case](https://github.com/fgebhart/smart_alarm/wiki/Installation-Guide#11-3d-printed-case)
+12. [Getting Started](https://github.com/fgebhart/smart_alarm/wiki/Installation-Guide#12-getting-started)
 
 
 ## Hardware Needed
