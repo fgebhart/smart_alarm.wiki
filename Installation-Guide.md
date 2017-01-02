@@ -431,9 +431,22 @@ Besides the apache web server, which should always running, the smart_alarm scri
 
 `. $smart_home_path/autostart.sh`
 
-## 9.2 Change Hostname
+## 9.2 Change Hostname (Optional)
 
+We want to reach our Raspberry Pi Zero as easy as possible. Therefore we need to change the Pis hostname. Doing so we are able to simply type the Pis hostname in our smartphones (or any other computers) browser.
+In order to change your Pis hostname we recommend following [this tutorial](http://www.howtogeek.com/167195/how-to-change-your-raspberry-pi-or-other-linux-devices-hostname/). First you need to edit the following file by typing:
 
+`sudo nano /etc/hosts`
+
+Here you need to edit the last line which starts with `127.0.1.1`. Remove the current hostname `raspberrypi` and add whatever name you want to give your system. Now edit the file /etc/hostname by typing:
+
+`sudo nano /etc/hostname`
+
+Again replace `raspberrypi` with the name you want to name your Pi. In order to apply the changes type:
+
+`sudo /etc/init.d/hostname.sh`
+
+Since all scripts placed in `/init.d/` are being started after each boot up, your hostname will be the name you chose from now on.
 
 
 ## 9.3 Change Password (Optional)
@@ -443,10 +456,6 @@ Changing your user password is easy. Even though this is optional, we recommend 
 `sudo raspi-condig`
 
 Navigate to the option `Change User Password` and follow the instructions. 
-
-
-## 9.4 something else?
-
 
 
 # 10. WiFi-Stick
