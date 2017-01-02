@@ -389,6 +389,8 @@ In this section we will explain you the final configurations you have to perform
 ## 9.2 Change Hostname
 
 
+
+
 ## 9.3 Change Password (Optional)
 
 Changing your user password is easy. Even though this is optional, we recommend doing it. Just type:
