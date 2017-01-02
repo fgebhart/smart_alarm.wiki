@@ -428,6 +428,7 @@ The default path would be “/home/pi/smart_alarm/smart_alarm”
 Besides the apache web server, which should always running, the smart_alarm script also should be active after booting. To archive this, the autostart.sh script should be executed automatically after booting. This can be done by added following two lines at the ent of the file /etc/rc.local:
 
 `. /etc/environment`
+
 `. $smart_home_path/autostart.sh`
 
 ## 9.2 Change Hostname
