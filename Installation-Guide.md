@@ -428,15 +428,15 @@ _***CAUTION:*** After soldering a device to the Raspberry Pi Zeros test pads, yo
 
 Like shown on [home of this wiki](https://github.com/fgebhart/smart_alarm/wiki) this project uses the "EDIMAX EW-7811UN Wireless USB Adapter". Of course it should be possible to use just any kind of WiFi USB Stick in this project, but keep in mind that we just tested the one described. 
 
-Now take apart the WiFi-stick by ..................................... like shown in the picture:
+Now take apart the WiFi-stick by slightly lifting the plastic case at the flat side of the usb plug. You should be able to remove everything, such that you have the bare wifi board laying in front of you, like shown in the picture:
 
-_***PICTURE: TAKE APART WIFI STICK***_
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/wifi_stick_taking_apart.JPG" width="500">
 
 ## 10.3 Soldering to Pis Test Pads
 
 After taking apart the WiFi-stick you'll need to cut four wires to a length of about 4cm. Solder the USB connections to the Raspberry Pi Zero test pads like shown in the picture:
 
-_***PICTURE: CONNECT USB TO PIS TEST PADS***_
+<img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/wifi_stick_connected.JPG" width="500">
 
 Again, keep in mind, that it will not be possible to connect additional USB devices to the Pis micro USB connection after using the USB test pads. Once the soldering is done, plug in the Pis power supply and check if the connection is working. The WiFi-stick should start blinking a few seconds after plugging in the power supply. Wait until booting is done and establish a WiFi ssh connection. All further steps will be based on using a ssh connection like this. In order to check your internet connection and update your Pi to the latest Raspbian version, type:
 
