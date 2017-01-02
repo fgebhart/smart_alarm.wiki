@@ -419,7 +419,16 @@ On a mobile phone:
 In this section we will explain you the final configurations you have to perform in order to get the system working. This includes system configurations, linking the _autostart.sh_ script to the boot process, changing the Pis hostname in order to provide an easy user access and change your Pis user password for more safety.
 
 ## 9. 1 Autostart Script & Environment Variable
+We’re needing the path to the folder containing the python scripts in some places. Therefore we have to define the environment variable “smart_alarm_path”. The standard way is defining the variable in /etc/environment. To do this just add following line at the end of the file:
 
+`smart_alarm_path=”/path/to/smart_alarm/smart_alarm”`
+
+The default path would be “/home/pi/smart_alarm/smart_alarm”
+
+Besides the apache web server, which should always running, the smart_alarm script also should be active after booting. To archive this, the autostart.sh script should be executed automatically after booting. This can be done by added following two lines at the ent of the file /etc/rc.local:
+
+`. /etc/environment`
+`. $smart_home_path/autostart.sh`
 
 ## 9.2 Change Hostname
 
