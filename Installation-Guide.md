@@ -199,7 +199,7 @@ Once your circuit is soldered and your alternate pin function is configured via 
 
 now change folder and run omxplayer to play the example audio file:
 
-`cd ~/smart_alarm//tests/`
+`cd ~/smart_alarm/tests/`
 
 `omxplayer example.mp3`
 
@@ -238,7 +238,7 @@ This script prompts you to enter a text and reads it by using pyttsx and espeak.
 
 ## 4.5 Install Music Player Client & Daemon
 
-Because we don't just want to play mp3 files which we have locally on the Pis sd card, we need to install the [Music Player Client & Daemon](https://musicpd.org/). Using the mpc we are able to listen to tons of different internet radio stations. Since this alarm clock is a _Internet of Things_ alarm clock, we for sure want to enable listening to internet radio stations. So go ahead and install
+Because we don't just want to play mp3 files which we have locally on the Pis sd card, we need to install the [Music Player Client & Daemon](https://musicpd.org/). Using the music player client (mpc) we are able to listen to tons of different internet radio stations. Since this alarm clock is a _Internet of Things_ alarm clock, we for sure want to enable listening to internet radio stations. So go ahead and install
 
 `sudo apt-get install mpd mpc`
 
@@ -278,7 +278,7 @@ Consider the following fritzing schematic for wiring information:
 <img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/amp_pwm_audio.png" width="500">
 
 As you can see we are using another Raspberry Pi pin for controlling the amplifier. The yellow wire coming from gpio 12 is connected to the amplifiers switch input pin. Therefore we need to add another line of code to all future python scripts (don't worry we've already done this!) which enables the amplifier by just sending a logical one for _turn on_ and a zero for _turn off_ vice versa. This appears to be handy since you might have noticed the noise produced by the Raspberry Pis pulse width modulation.
-Once you have connected everything your setup should similar to the following one:
+Once you have connected everything your setup should look similar to the following one:
 
 <img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/amp_display_system.jpg" width="500">
 
