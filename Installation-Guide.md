@@ -404,7 +404,7 @@ The last thing we have to do is giving the apache server the right to change the
 `sudo chmod o+w data.xml`
 
 ## 8.2 Testing of the Apache server
-After that you should see the following webpage if you call the ip address of the raspberry pi zero in web browser.
+After that you should see the following webpage if you call the ip address or hostname of the raspberry pi in a web browser.
 
 On a PC:
 
