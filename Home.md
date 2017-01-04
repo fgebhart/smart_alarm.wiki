@@ -2,7 +2,7 @@
 
 _smart_alarm_ is an open-source project about building and programming a Internet of Things alarm clock. This repository and wiki provides all information you need to build the smart alarm clock on your own. Cloning the repository files to your Raspberry Pi Zero will enable you to check your soldering and finally run the main program easily. To complete this project you need basic knowledge in soldering and programming. This is what smart_alarm looks from the inside:
 
-<img src="https://lh3.googleusercontent.com/fzJHfbnFJ8ivCRdsbvp2b3iq3OHH7xFXnOOPfsEZTB_wnUl7BGZdeDr1ziNi4YyFPBuGhwT8mKbqcM4=w1854-h990-rw" width="400">
+<img src="https://drive.google.com/file/d/0B4Rkfwm6wNOZYzc0VW5KMTRaLTA/preview" width="400">
 
 See the following table of content for all information in this wiki:
 
