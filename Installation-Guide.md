@@ -425,11 +425,13 @@ We need the path to the folder containing the python scripts in some places. The
 
 The default path would be “/home/pi/smart_alarm/smart_alarm”
 
-Besides the apache web server, which should always be running, the smart_alarm script also should be active after booting. To achieve this, the autostart.sh script should be executed automatically after booting. This can be done by adding following two lines at the end of the file /etc/rc.local, but before the line `exit o`:
+Besides the apache web server, which should always be running, the smart_alarm script also should be active after booting. To achieve this, the autostart.sh script should be executed automatically after booting. This can be done by adding following two lines at the end of the file /etc/rc.local, but before the line `exit 0`:
 
-`. /etc/environment`
+
+`export smart_alarm_path=/home/pi/smart_alarm/smart_alarm`
 
 `. $smart_alarm_path/autostart.sh`
+
 
 ## 9.2 Change Hostname (Optional)
 
