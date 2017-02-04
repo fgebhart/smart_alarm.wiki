@@ -429,7 +429,7 @@ Besides the apache web server, which should always be running, the smart_alarm s
 
 `. /etc/environment`
 
-`. $smart_home_path/autostart.sh`
+`. $smart_alarm_path/autostart.sh`
 
 ## 9.2 Change Hostname (Optional)
 
