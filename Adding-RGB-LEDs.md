@@ -10,7 +10,7 @@ To add colorful RGB LEDs, you gotta:
 ### 2. Connect wires the right (new) way:
 * LED Power = 5V pin#04
 * LED Ground = pin#34
-* LED Data = GPIO13 pin#33 (therefore remove "PWM Audio left" since we are just using "PWM Audio right"
+* LED Data = GPIO12 pin#32
 
 ### 3. Make sure pigpio deamon is started on bootup by adding the following line to the autostart.sh script:
 * sudo pigpiod
