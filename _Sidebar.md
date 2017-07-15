@@ -1,8 +1,7 @@
 # [Wiki Home Page](https://github.com/fgebhart/smart_alarm/wiki)
 
-## [Getting Started](First-Installation)
+## Installation Guide
 
-* [**First Installation**](First-Installation)
 * [Set up Raspberry Pi Zero](https://github.com/fgebhart/smart_alarm/wiki/Set-up-Raspberry-Pi-Zero)
 * [Alphanumeric Display](https://github.com/fgebhart/smart_alarm/wiki/Alphanumeric-Display)
 * [Clone Project Code](https://github.com/fgebhart/smart_alarm/wiki/Clone-Project-Code)
@@ -17,6 +16,6 @@
 * [Getting Started](https://github.com/fgebhart/smart_alarm/wiki/Getting-Started)
 
 
-## [Configure your Smala](Configuration)
+## Configure your Smala
 
 * [...](...)
