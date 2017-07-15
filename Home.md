@@ -40,4 +40,4 @@ Consider this image for understanding the connection of the Raspberry PI GPIO co
 
 ***
 
-**-> next step:** [1. Set up Raspberry Pi Zero](https://github.com/fgebhart/smart_alarm/wiki/1.-Set-up-Raspberry-Pi-Zero)
+**-> start with the first step:** [1. Set up Raspberry Pi Zero](https://github.com/fgebhart/smart_alarm/wiki/1.-Set-up-Raspberry-Pi-Zero)
