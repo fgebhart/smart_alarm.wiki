@@ -31,7 +31,7 @@ This image shows the complete wiring of the overall smart_alarm project. Swap th
 
 ## Raspberry Pi Zero GPIO Connections
 
-Consider this image for understanding the connection of the Raspberry PI GPIO connections:
+Consider this image for a better understanding of the connection of the Raspberry PI GPIO connections:
 
 <img src="http://i.imgur.com/jC4yKy8.png" width="700">
 
