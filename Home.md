@@ -23,7 +23,7 @@ In order to complete the project you need the following (or similar) things:
 * **Screws**: 4x M2 6mm, 4x M2.5 6mm, 4x M2.5 16mm
 * Resistors, Capacitors, Wires, ...
 
-## Wiring of the Setup
+## Wiring
 
 This image shows the complete wiring of the overall smart_alarm project. Swap the breadboard with the mentioned hole grid board and you will be able to fit everything into the provided 3D-printable case. Note that I couldn't find the appropriate LEDs in Fritzing so I just used those with four legs. Check the [LEDs section]() for more information.
 
