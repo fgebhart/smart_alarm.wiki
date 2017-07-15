@@ -10,12 +10,13 @@
 * [Audio Amplifier](https://github.com/fgebhart/smart_alarm/wiki/Audio-Amplifier)
 * [Button](https://github.com/fgebhart/smart_alarm/wiki/Button)
 * [Photocell](https://github.com/fgebhart/smart_alarm/wiki/Photocell)
-* []()
-* []()
-* []()
-* []()
+* [Apache Server](https://github.com/fgebhart/smart_alarm/wiki/Apache-Server)
+* [Configure Setup](https://github.com/fgebhart/smart_alarm/wiki/Configure-Setup)
+* [WiFi-Stick](https://github.com/fgebhart/smart_alarm/wiki/WiFi-Stick)
+* [3D-Printed Case](https://github.com/fgebhart/smart_alarm/wiki/3D-Printed-Case)
+* [Getting Started](https://github.com/fgebhart/smart_alarm/wiki/Getting-Started)
 
 
-## [Configure your Smala](Configureation)
+## [Configure your Smala](Configuration)
 
 * [...](...)
