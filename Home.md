@@ -35,3 +35,9 @@ This image shows the complete wiring of the overall smart_alarm project. Swap th
 Consider this image for understanding the connection of the Raspberry PI GPIO connections:
 
 <img src="http://i.imgur.com/jC4yKy8.png" width="700">
+
+
+
+***
+
+**-> next step:** [1. Set up Raspberry Pi Zero](https://github.com/fgebhart/smart_alarm/wiki/1.-Set-up-Raspberry-Pi-Zero)
