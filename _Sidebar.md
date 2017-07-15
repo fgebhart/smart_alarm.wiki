@@ -15,10 +15,10 @@
 * [11. 3D-Printed Case](https://github.com/fgebhart/smart_alarm/wiki/11.-3D-Printed-Case)
 * [12. Getting Started](https://github.com/fgebhart/smart_alarm/wiki/12.-Getting-Started)
 
-## Add-ons
-
-* [RGB LEDs](https://github.com/fgebhart/smart_alarm/wiki/Addon:-LEDs)
-
 ## Configure your Smala
 
 * [...](...)
+
+## Add-ons
+
+* [RGB LEDs](https://github.com/fgebhart/smart_alarm/wiki/Addon:-LEDs)
