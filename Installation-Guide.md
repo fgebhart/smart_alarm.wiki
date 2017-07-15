@@ -123,7 +123,7 @@ and play around a little with the given python script.
 If you should encounter problems using the [adafruit Python LED Backpack library](https://github.com/adafruit/Adafruit_Python_LED_Backpack) try to recap the instructions in [section 2. Display](#2-display) and follow the steps in the mentioned [adafruit 14-Segment Alpha-numeric LED FeatherWing tutorial](https://learn.adafruit.com/14-segment-alpha-numeric-led-featherwing/overview) to check if you did not forget anything.
 
 
-# 4. Enable Audio
+# 4. Enable Audio via PWM
 
 ## 4.1 Low-Pass-Filter Circuit
 
@@ -366,7 +366,7 @@ Once you are satisfied with the connection of your photocell you might want to c
 If you have done everything flawlessly this script should print you your surrounding brightness. Cover the sensor with your fingers and check the data output in your command line.
 
 
-# 8. Setup Apache Server
+# 8. Apache Server
 One of our goals was to keep the design of the clock as simple as possible. As a result we had to find a way to configure the clock without the use of more than one button. Therefore we are using an apache webserver on the raspberry pi to set the alarm time, the type of content which is played and many more options.
 
 ## 8.1 Installation of Apache Server
