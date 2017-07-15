@@ -4,23 +4,7 @@ _smart_alarm_ is an open-source project about building and programming a Interne
 
 <img src="https://github.com/fgebhart/smart_alarm/blob/master/instructions/pics/final_assembly.JPG" width="400">
 
-See the following table of content for all information in this wiki:
-
-# [Installation Guide](Installation-Guide)
-
-1. [Raspberry Pi Zero running Raspbian](https://github.com/fgebhart/smart_alarm/wiki/Installation-Guide#1-raspberry-pi-zero-running-raspbian)
-2. [Display](https://github.com/fgebhart/smart_alarm/wiki/Installation-Guide#2-display)
-3. [Clone Project Code](https://github.com/fgebhart/smart_alarm/wiki/Installation-Guide#3-clone-project-code)
-4. [Enable Audio](https://github.com/fgebhart/smart_alarm/wiki/Installation-Guide#4-enable-audio)
-5. [Audio Amplifier](https://github.com/fgebhart/smart_alarm/wiki/Installation-Guide#5-audio-amplifier)
-6. [Button](https://github.com/fgebhart/smart_alarm/wiki/Installation-Guide#6-button)
-7. [Photocell](https://github.com/fgebhart/smart_alarm/wiki/Installation-Guide#7-photocell)
-8. [Setup Apache Server](https://github.com/fgebhart/smart_alarm/wiki/Installation-Guide#8-setup-apache-server)
-9. [Configure Setup](https://github.com/fgebhart/smart_alarm/wiki/Installation-Guide#9-configure-setup)
-10. [WiFi Stick](https://github.com/fgebhart/smart_alarm/wiki/Installation-Guide#10-wifi-stick)
-11. [3D-Printed Case](https://github.com/fgebhart/smart_alarm/wiki/Installation-Guide#11-3d-printed-case)
-12. [Getting Started](https://github.com/fgebhart/smart_alarm/wiki/Installation-Guide#12-getting-started)
-
+See the table of content for our wiki in the sidebar on the right!
 
 ## Hardware Needed
 
