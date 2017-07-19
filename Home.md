@@ -1,8 +1,8 @@
 # Welcome to the Smart Alarm wiki!
 
-_smart_alarm_ is an open-source project about building and programming a _Internet of Things alarm clock_. This [repository](https://github.com/fgebhart/smart_alarm) and [wiki](https://github.com/fgebhart/smart_alarm/wiki) provides all information you need to build the smart alarm clock on your own. After soldering the hardware parts, 3d-printing the case, assembling and cloning the code to your Raspberry Pi you will be able to configure your system as you like! To complete this project you might need basic knowledge in soldering and programming. This is what smart_alarm looks from the inside:
+_Smala_ is an open-source project about building and programming a _Smart Internet of Things alarm clock_. This [repository](https://github.com/fgebhart/smart_alarm) and [wiki](https://github.com/fgebhart/smart_alarm/wiki) provides all information you need to build the smart alarm clock on your own. After soldering the hardware parts, 3d-printing the case, assembling and cloning the code to your Raspberry Pi you will be able to configure your system as you like! To complete this project you might need basic knowledge in soldering and programming. This is what smart_alarm looks from the inside:
 
-<img src="http://i.imgur.com/erhxXFE.jpg" width="400">
+<img src="http://i.imgur.com/v1F8rrX.jpg" width="400">
 
 See the table of content for our wiki in the sidebar on the right!
 
@@ -35,8 +35,13 @@ Consider this image for a better understanding of the connection of the Raspberr
 
 <img src="http://i.imgur.com/jC4yKy8.png" width="700">
 
+## CAD Design
+
+The 3D-printable design can be [downloaded on thingiverse](https://www.thingiverse.com/thing:2009740) and will be described in [section 11. 3D Printed Case](https://github.com/fgebhart/smart_alarm/wiki/11.-3D-Printed-Case):
+
+<img src="http://i.imgur.com/ZMnoVmL.jpg" width="400">
 
 
 ***
 
-**-> start with the first step:** [1. Set up Raspberry Pi Zero](https://github.com/fgebhart/smart_alarm/wiki/1.-Set-up-Raspberry-Pi-Zero)
+**-> jump right in with the first step:** [1. Set up Raspberry Pi Zero](https://github.com/fgebhart/smart_alarm/wiki/1.-Set-up-Raspberry-Pi-Zero)
