@@ -21,4 +21,4 @@
 
 ## Add-ons
 
-* [RGB LEDs](https://github.com/fgebhart/smart_alarm/wiki/Addon:-LEDs)
+* [RGB LEDs](https://github.com/fgebhart/smart_alarm/wiki/RGB-LEDs)
