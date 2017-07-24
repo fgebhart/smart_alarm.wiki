@@ -11,11 +11,9 @@ sudo apt-get update
 sudo apt-get upgrade
 ```
 
-you will realize that your system no longer is able to start the `smart_alarm.py` script since an RuntimeError in `display_class.py`. The complete Error looks like:
+you will realize that your system no longer is able to start the `smart_alarm.py` script since an RuntimeError in `display_class.py`. The complete error looks like:
 
 ```
-pi@smartalarm:~/smart_alarm/smart_alarm $ python smart_alarm.py 
--> now initializing variables...
 Traceback (most recent call last):
   File "smart_alarm.py", line 461, in <module>
     display = Display()
@@ -40,7 +38,7 @@ and afterwards installing it again, like:
 
 `sudo pip install adafruit-gpio`
 
-This should do the trick! 
+This should do the trick! Try running the `smart_alarm.py`-, the `autostart.sh` script or rebooting the Pi.
 
 
 
