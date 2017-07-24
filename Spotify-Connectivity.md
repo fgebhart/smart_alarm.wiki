@@ -26,7 +26,7 @@ Once logged in as normal user `pi` we proceed. Now make sure your Pi is updated 
 
 `sudo apt-get update`
 
-If all the aforementioned steps succeed install the required packages:
+If all the aforementioned steps succeed, install the required packages:
 
 ```
 sudo apt-get install mopidy
