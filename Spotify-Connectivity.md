@@ -37,7 +37,7 @@ After the installation you should be able to run mopidy by typing
 
 `mopidy`
 
-to the command line. The music player server will initialize the config file and print its info messages so you'll be able to see where its config file is located. As default you will find the config file at `/home/pi/.config/mopidy/mopidy.conf`. Reboot your Pi to apply all changes:
+to the command line. The music player server will initialize the config file and print its info messages so you'll be able to see where its config file is located. (If you should run into a Runtime Error due to "Address is already in use" check out the provided [troubleshooting section](https://github.com/fgebhart/smart_alarm/wiki/Troubleshooting#running-mopidy-returns-a-frontend-error-due-to-address-already-in-use)). As default you will find the config file at `/home/pi/.config/mopidy/mopidy.conf`. Reboot your Pi to apply all changes:
 
 `sudo reboot`
 
