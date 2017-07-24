@@ -40,5 +40,29 @@ and afterwards installing it again, like:
 
 This should do the trick! Try running the `smart_alarm.py`-, the `autostart.sh` script or rebooting the Pi.
 
+***
+
+## Running _mopidy_ returns and Frontend Error due to "Adress already in use"
+
+If you are trying to install mopidy after you already installed MPD you might get the following error when trying to run `mopidy` in your Pis command line:
+
+```
+ERROR    Frontend (MpdFrontend) initialization error: MPD server startup failed: [Errno 98] Address already in use
+```
+
+This is caused due to MPD is already up and running on the specified adress.
+
+### Solution: 
+
+A quick solution to the problem is manually stopping the MPD. First check if it is really running, by typing:
+
+`sudo service mpd status`
+
+If it is active (running) you might stop via:
+
+`sudo service mpd stop`
+
+Now, one more time run `mopidy`. It should now be possible to use Mopidy as well as the Mopidy Spotify extension.
+
 
 
