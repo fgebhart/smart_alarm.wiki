@@ -1,4 +1,22 @@
+If you want to add some flashy RGB LEDs to your smart alarm project, this is the place to be! The APA102C ([datasheet](https://cdn-shop.adafruit.com/product-files/2343/APA102C.pdf)) perfectly fit our project. Since the PWM (pulse-width-modulation) output of the Raspberry Pi Zero is already used for generating audio output we are not able to use similar LEDs like the WS2812B ([datasheet](https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf)) aka Neopixles because they need to be controlled by real hardware PWM pins. The APA102C LEDs in contrast come with an in-built continuous oscillation PWM which can simply be controlled by SPI (Serial Peripheral Interface). See [this adafruit tutorial](https://learn.adafruit.com/adafruit-dotstar-leds/overview) about the differences between Dotstar and Neopixles.
 
+## 1. Preparation
+...
+
+## 2. Soldering LEDs
+...
+
+## 3. Assembly
+...
+
+
+
+
+
+
+
+
+***
 
 **NOTE:** This is still in experimental phase and not yet published
 
