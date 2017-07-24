@@ -25,4 +25,4 @@
 
 ## Miscellaneous
 
-* Troubleshooting
+* [Troubleshooting](https://github.com/fgebhart/smart_alarm/wiki/Troubleshooting)
