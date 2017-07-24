@@ -42,7 +42,7 @@ This should do the trick! Try running the `smart_alarm.py`-, the `autostart.sh` 
 
 ***
 
-## Running _mopidy_ returns and Frontend Error due to "Adress already in use"
+## Running _mopidy_ returns a Frontend Error due to "Address already in use"
 
 If you are trying to install mopidy after you already installed MPD you might get the following error when trying to run `mopidy` in your Pis command line:
 
@@ -50,7 +50,7 @@ If you are trying to install mopidy after you already installed MPD you might ge
 ERROR    Frontend (MpdFrontend) initialization error: MPD server startup failed: [Errno 98] Address already in use
 ```
 
-This is caused due to MPD is already up and running on the specified adress.
+This is caused due to MPD is already up and running on the specified address.
 
 ### Solution: 
 
