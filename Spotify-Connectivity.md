@@ -85,6 +85,39 @@ Also find the `[file]` and `[local]` sections and disable them by uncommenting a
 
 `enabled = false`
 
+After doing this you are done configuring mopidy.
 
 
+## 3. Running Music Player Client via command line
 
+Playing your Spotify tracks will be done a dedicated Music Player Client. If you already completed step [4.5  Install Music Player Client & Daemon](https://github.com/fgebhart/smart_alarm/wiki/4.-Enable-Audio-via-PWM#45-install-music-player-client--daemon) you don't need to install `mpc` again. If not install `mpc` by:
+
+`sudo apt-get install mpc`
+
+As described in [step 4.5](https://github.com/fgebhart/smart_alarm/wiki/4.-Enable-Audio-via-PWM#45-install-music-player-client--daemon) the client is controlled via a set of simple commands. In order to add your Spotify playlist to the `mpc`-playlist you'll need to copy the "Spotify URL". Go to your Spotify App and right click the desired playlist, select "Copy Spotify URL".
+
+<img src="http://i.imgur.com/WAEgqPU.png" width="500">
+
+Now go back to your Raspberry Pi terminal and type:
+
+`mpc clear`
+
+to reset your playlist. Now add your spotify playlist to the mpc playlist by typing:
+
+`mpc add spotify:user:fogmusic:playlist:7A0Z7q3JyYSOmfyRXEkSvn`
+
+If you want to check the content of your mpc playlist hit:
+
+`mpc playlist`
+
+If you made it till here without any errors you are now able to listen to your spotify playlists through the commandline. Simply type the following commands to control the playback:
+
+```
+mpc play
+mpc pause
+mpc stop
+mpc next
+```
+
+
+... so far the Spotify Connectivity is enabled. But we still need to implement the service to the smartalarm webpage, such that it is easily accessible... to be continued.
