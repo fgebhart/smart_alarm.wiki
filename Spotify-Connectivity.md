@@ -36,7 +36,7 @@ to the command line. The music player server will initialize the config file and
 
 In between you need to authenticate Mopidy to access your Spotify account. Therefore visit the [mopidy authentication page](https://www.mopidy.com/authenticate/#spotify). Follow the steps by logging into your Spotify account and take note of the provided `client_id` and `client_secret`.
 
-<img src="http://i.imgur.com/OpGdGhl.png" width="500">
+<img src="http://i.imgur.com/OpGdGhl.png" width="900">
 
 Now logged into your Pi again we need to apply some changes to the config file, by typing:
 
@@ -96,7 +96,7 @@ Playing your Spotify tracks will be done a dedicated Music Player Client. If you
 
 As described in [step 4.5](https://github.com/fgebhart/smart_alarm/wiki/4.-Enable-Audio-via-PWM#45-install-music-player-client--daemon) the client is controlled via a set of simple commands. In order to add your Spotify playlist to the `mpc`-playlist you'll need to copy the "Spotify URL". Go to your Spotify App and right click the desired playlist, select "Copy Spotify URL".
 
-<img src="http://i.imgur.com/WAEgqPU.png" width="500">
+<img src="http://i.imgur.com/WAEgqPU.png" width="600">
 
 Now go back to your Raspberry Pi terminal and type:
 
@@ -119,5 +119,5 @@ mpc stop
 mpc next
 ```
 
-
+***
 ... so far the Spotify Connectivity is enabled. But we still need to implement the service to the smartalarm webpage, such that it is easily accessible... to be continued.
