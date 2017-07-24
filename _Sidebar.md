@@ -22,3 +22,7 @@
 ## Add-ons
 
 * [RGB LEDs](https://github.com/fgebhart/smart_alarm/wiki/RGB-LEDs)
+
+## Miscellaneous
+
+* Troubleshooting
