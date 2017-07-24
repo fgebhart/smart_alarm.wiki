@@ -128,5 +128,9 @@ mpc stop
 mpc next
 ```
 
+See the following image as an example of how to add your spotify playlist to the mpc playlist:
+<img src="http://i.imgur.com/BkSxEC3.png" width="600">
+
+
 ***
 ... so far the Spotify Connectivity is enabled. But we still need to implement the service to the smartalarm webpage, such that it is easily accessible... to be continued.
