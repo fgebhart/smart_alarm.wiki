@@ -17,7 +17,7 @@
 
 ## Configure your Smala
 
-* [...](...)
+* [Spotify Connectivity](https://github.com/fgebhart/smart_alarm/wiki/Spotify-Connectivity)
 
 ## Add-ons
 
