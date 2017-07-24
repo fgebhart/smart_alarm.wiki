@@ -5,7 +5,12 @@ Spotify is a versatile and open platform for music worldwide. Instead of updatin
 
 ## 1. Install Mopidy and Mopidy-Spotify
 
-At first, we need to get the KEY from mopidy
+
+At first, we need to login as root to perform the following two commands. Type
+
+`sudo su`
+
+Now get the KEY from mopidy
 
 `wget -q -O - https://apt.mopidy.com/mopidy.gpg | apt-key add -`
 
@@ -13,7 +18,11 @@ Add the source list for Raspbian Jessie:
 
 `wget -q -O /etc/apt/sources.list.d/mopidy.list https://apt.mopidy.com/jessie.list`
 
-Now make sure your Pi is updated to the latest version:
+We will log out `root` for sake of security, even though we could use it for the following steps:
+
+`exit`
+
+Once logged in as normal user `pi` we proceed. Now make sure your Pi is updated to the latest version:
 
 `sudo apt-get update`
 
